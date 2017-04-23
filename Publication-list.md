@@ -1,0 +1,33 @@
+This is a non-exhaustive list of scientific publications using GGIR, used GGIR algorithms, or contributed to the development and evaluation:
+
+## 2017
+* Doherty A et al. Large Scale Population Assessment of Physical Activity Using Wrist Worn Accelerometers: The UK Biobank Study. PLoSONE. 2017 Feb 1;12(2):e0169649. doi: 10.1371/journal.pone.0169649
+
+## 2016
+* Duncan MJ et al. Balanced: a randomised trial examining the efficacy of two self-monitoring methods for an app-basedmulti-behaviour intervention to improve physical activity, sitting and sleep in adults. BMC Public Health. 2016 Jul 30;16:670. doi: 10.1186/s12889–016–3256-x.
+* Knuth AG et al. Objectively-measured physical activity in children is influenced by social indicators rather than biological lifecourse factors: Evidence from a Brazilian cohort. Prev Med. 2016 Dec 30. pii: S0091–7435(16)30454–6. doi: 10.1016/j.ypmed.2016.12.051.
+* Afshar et al. Changes in physical activity after bariatric surgery: using objective and self-reported measures. Surg Obes Relat Dis. 2016 Sep 13. pii: S1550–7289(16)30698–0. doi: 10.1016/j.soard.2016.09.012.
+* Charman et al The effect of percutaneous coronary intervention on habitual physical activity in older patients. BMC Cardiovasc Disord. 2016 Dec 3;16(1):248.
+* Hiden et al Prediction of workflow execution time using provenance traces: practical applications in medical data processing. IEEE eScience Conference, Baltimore 2016
+* Noonan RJ,et al. Comparison of children’s free-living physical activity derived from wrist and hip raw accelerations during the segmented week. Journal of Sports Sciences 2016:1–6.
+* Rowlands AV et al. Raw Accelerometer Data Analysis with GGIR R-package: Does Accelerometer Brand Matter? Med Sci Sports Exerc. 2016 Oct;48(10):1935–41
+* Bakrania, K., et al (2016). Developing and validating intensity-based thresholds on raw accelerometer data for discriminating between sedentary behaviours and light-intensity physical activities: a MAD approach. PLoS One. 11(10): e0164045. doi:10.1371/journal.pone.0164045
+* Rowlands, A.V. et al (2016). Moving forward with backwards compatibility: Translating wrist accelerometer data. Medicine and Science in Sport and Exercise. DOI: 10.1249/MSS.0000000000001015
+* Hildebrand M et al. Evaluation of raw acceleration sedentary thresholds in children and adults. Scand J Med Sci Sports. 2016 Nov 22. doi: 10.1111/sms.12795. [Epub ahead of print]
+* Fairclough SJ et al Wear Compliance and Activity in Children Wearing Wrist- and Hip-Mounted Accelerometers. Med Sci Sports Exerc. 2016 Feb;48(2):245–53. doi: 10.1249/MSS.0000000000000771.
+
+##2015
+* Bell, J. A. et al. Healthy obesity and objective physical activity. Am. J. Clin. Nutr. (2015). doi:10.3945/ajcn.115.110924
+* Esteban-Cornejo, I. et al. Physical Activity throughout Adolescence and Cognitive Performance at 18 Years of Age. Med. Sci. Sports Exerc. 47, 2552–7 (2015).
+* Horta, B. L. et al. Objectively measured physical activity and sedentary-time are associated with arterial stiffness in Brazilian young adults. Atherosclerosis 243, 148–54 (2015).
+* van Hees et al. A Novel, Open Access Method to Assess Sleep Duration Using a Wrist-Worn Accelerometer. PLoS One. 2015 Nov 16;10(11):e0142533. doi: 10.1371/journal.pone.0142533. eCollection 2015.
+* Sabia, S. et al. Physical Activity and Adiposity Markers at Older Ages: Accelerometer Vs Questionnaire Data. J. Am. Med. Dir. Assoc. 16, 438.e7–438.e13 (2015).
+
+##2014
+* da Silva, I. C. et al. Physical activity levels in three Brazilian birth cohorts as assessed with raw triaxial wrist accelerometry. Int. J. Epidemiol. (2014).
+* van Hees et al. Autocalibration of accelerometer data for free-living physical activity assessment using local gravity and temperature: an evaluation on four continents. J Appl Physiol (1985). 2014 Oct 1;117(7):738–44.
+* Hildebrand M et al. Age group comparability of raw accelerometer output from wrist- and hip-worn monitors. Med Sci Sports Exerc. 2014 Sep;46(9):1816–24. doi: 10.1249/MSS.0000000000000289.
+* Sabia, S. et al. Association Between Questionnaire- and Accelerometer-Assessed Physical Activity: The Role of Sociodemographic Factors. Am. J. Epidemiol. (2014). doi:10.1093/aje/kwt330
+
+##2013
+* van Hees et al. Separating movement and gravity components in an acceleration signal and implications for the assessment of human daily physical activity. PLoS One. 2013 Apr 23;8(4):e61691. doi: 10.1371/journal.pone.0061691. Print 2013.
