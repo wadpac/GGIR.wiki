@@ -1,4 +1,4 @@
-This is a non-exhaustive list of scientific publications using GGIR, using GGIR algorithms, or contributed to the development and evaluation of GGIR:
+This is a non-exhaustive list of scientific publications using GGIR, using GGIR algorithms, or contributing to the development and evaluation of GGIR:
 
 ## 2017
 * Noonan RJ, Fairclough SJ, et al. Context matters! sources of variability in weekend physical activity among families: a repeated measures study, BMC Public Health, 2017 April, doi: 10.1186/s12889-017-4232-9
