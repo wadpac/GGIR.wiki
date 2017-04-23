@@ -19,18 +19,18 @@ This is a non-exhaustive list of scientific publications using GGIR, using GGIR 
 * Hildebrand M et al. Evaluation of raw acceleration sedentary thresholds in children and adults. Scand J Med Sci Sports. 2016 Nov 22. doi: 10.1111/sms.12795. [Epub ahead of print]
 * Fairclough SJ et al Wear Compliance and Activity in Children Wearing Wrist- and Hip-Mounted Accelerometers. Med Sci Sports Exerc. 2016 Feb;48(2):245–53. doi: 10.1249/MSS.0000000000000771.
 
-##2015
+## 2015
 * Bell, J. A. et al. Healthy obesity and objective physical activity. Am. J. Clin. Nutr. (2015). doi:10.3945/ajcn.115.110924
 * Esteban-Cornejo, I. et al. Physical Activity throughout Adolescence and Cognitive Performance at 18 Years of Age. Med. Sci. Sports Exerc. 47, 2552–7 (2015).
 * Horta, B. L. et al. Objectively measured physical activity and sedentary-time are associated with arterial stiffness in Brazilian young adults. Atherosclerosis 243, 148–54 (2015).
 * van Hees et al. A Novel, Open Access Method to Assess Sleep Duration Using a Wrist-Worn Accelerometer. PLoS One. 2015 Nov 16;10(11):e0142533. doi: 10.1371/journal.pone.0142533. eCollection 2015.
 * Sabia, S. et al. Physical Activity and Adiposity Markers at Older Ages: Accelerometer Vs Questionnaire Data. J. Am. Med. Dir. Assoc. 16, 438.e7–438.e13 (2015).
 
-##2014
+## 2014
 * da Silva, I. C. et al. Physical activity levels in three Brazilian birth cohorts as assessed with raw triaxial wrist accelerometry. Int. J. Epidemiol. (2014).
 * van Hees et al. Autocalibration of accelerometer data for free-living physical activity assessment using local gravity and temperature: an evaluation on four continents. J Appl Physiol (1985). 2014 Oct 1;117(7):738–44.
 * Hildebrand M et al. Age group comparability of raw accelerometer output from wrist- and hip-worn monitors. Med Sci Sports Exerc. 2014 Sep;46(9):1816–24. doi: 10.1249/MSS.0000000000000289.
 * Sabia, S. et al. Association Between Questionnaire- and Accelerometer-Assessed Physical Activity: The Role of Sociodemographic Factors. Am. J. Epidemiol. (2014). doi:10.1093/aje/kwt330
 
-##2013
+## 2013
 * van Hees et al. Separating movement and gravity components in an acceleration signal and implications for the assessment of human daily physical activity. PLoS One. 2013 Apr 23;8(4):e61691. doi: 10.1371/journal.pone.0061691. Print 2013.
