@@ -1,6 +1,8 @@
 This is a non-exhaustive list of scientific publications using GGIR, using GGIR algorithms, or contributed to the development and evaluation of GGIR:
 
 ## 2017
+* Noonan RJ, Fairclough SJ, et al. Context matters! sources of variability in weekend physical activity among families: a repeated measures study, BMC Public Health, 2017 April, doi: 10.1186/s12889-017-4232-9
+* Ramires et al. Physical activity levels objectively measured among older adults: a population-based study in a Southern city of Brazil. Int J Behav Nutr Phys Act. 2017; 14: 13. doi:  10.1186/s12966-017-0465-3
 * Menai M, van Hees VT, et al. Accelerometer assessed moderate-to-vigorous physical activity and successful ageing: results from the Whitehall II study. Sci Rep. 2017 Apr 3;8:45772. doi: 10.1038/srep45772.
 * Doherty A et al. Large Scale Population Assessment of Physical Activity Using Wrist Worn Accelerometers: The UK Biobank Study. PLoSONE. 2017 Feb 1;12(2):e0169649. doi: 10.1371/journal.pone.0169649
 * Bradley AJ, Webb-Mitchell R, et al Sleep and circadian rhythm disturbance in bipolar disorder. Psychological Medicine
