@@ -1,12 +1,15 @@
-This is a non-exhaustive list of scientific publications using GGIR, used GGIR algorithms, or contributed to the development and evaluation:
+This is a non-exhaustive list of scientific publications using GGIR, using GGIR algorithms, or contributed to the development and evaluation of GGIR:
 
 ## 2017
 * Doherty A et al. Large Scale Population Assessment of Physical Activity Using Wrist Worn Accelerometers: The UK Biobank Study. PLoSONE. 2017 Feb 1;12(2):e0169649. doi: 10.1371/journal.pone.0169649
+* Bradley AJ, Webb-Mitchell R, et al Sleep and circadian rhythm disturbance in bipolar disorder. Psychological Medicine
+2017 Fenbruary, DOI: https://doi.org/10.1017/S0033291717000186
+* Menai M, van Hees VT, et al. Accelerometer assessed moderate-to-vigorous physical activity and successful ageing: results from the Whitehall II study. Sci Rep. 2017 Apr 3;8:45772. doi: 10.1038/srep45772.
+* Knuth AG et al. Objectively-measured physical activity in children is influenced by social indicators rather than biological lifecourse factors: Evidence from a Brazilian cohort. Prev Med. 2017 April. 97:40-40 doi: 10.1016/j.ypmed.2016.12.051.
+* Afshar et al. Changes in physical activity after bariatric surgery: using objective and self-reported measures. Surg Obes Relat Dis. 2017 March. doi: 10.1016/j.soard.2016.09.012.
 
 ## 2016
 * Duncan MJ et al. Balanced: a randomised trial examining the efficacy of two self-monitoring methods for an app-basedmulti-behaviour intervention to improve physical activity, sitting and sleep in adults. BMC Public Health. 2016 Jul 30;16:670. doi: 10.1186/s12889–016–3256-x.
-* Knuth AG et al. Objectively-measured physical activity in children is influenced by social indicators rather than biological lifecourse factors: Evidence from a Brazilian cohort. Prev Med. 2016 Dec 30. pii: S0091–7435(16)30454–6. doi: 10.1016/j.ypmed.2016.12.051.
-* Afshar et al. Changes in physical activity after bariatric surgery: using objective and self-reported measures. Surg Obes Relat Dis. 2016 Sep 13. pii: S1550–7289(16)30698–0. doi: 10.1016/j.soard.2016.09.012.
 * Charman et al The effect of percutaneous coronary intervention on habitual physical activity in older patients. BMC Cardiovasc Disord. 2016 Dec 3;16(1):248.
 * Hiden et al Prediction of workflow execution time using provenance traces: practical applications in medical data processing. IEEE eScience Conference, Baltimore 2016
 * Noonan RJ,et al. Comparison of children’s free-living physical activity derived from wrist and hip raw accelerations during the segmented week. Journal of Sports Sciences 2016:1–6.
