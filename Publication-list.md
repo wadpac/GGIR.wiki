@@ -1,4 +1,4 @@
-This is a non-exhaustive list of 29+ scientific publications using GGIR, using GGIR algorithms, or contributing to the development and evaluation of GGIR:
+This is a non-exhaustive list of scientific publications using GGIR, using GGIR algorithms, or contributing to the development and evaluation of GGIR:
 
 ## 2017
 * Richardson AS, Troxel WM, One size doesn’t fit all: cross-sectional associations between neighborhood walkability, crime and physical activity depends on age and sex of residents. 2017. 17:97. BMC Public Health. DOI: 10.1186/s12889-016-3959-z
