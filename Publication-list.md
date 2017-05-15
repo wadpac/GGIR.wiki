@@ -1,6 +1,7 @@
 This is a non-exhaustive list of scientific publications using GGIR, using GGIR algorithms, or contributing to the development and evaluation of GGIR:
 
 ## 2017
+* Lloyd J, Creanor S, et al. Trial baseline characteristics of a cluster randomised controlled trial of a school-located obesity prevention programme; the Healthy Lifestyles Programme (HeLP) trial. 2017. 17:291 BMC Public HealthBMC series – open, inclusive and trusted201717:291 DOI: 10.1186/s12889-017-4196-9
 * Fairclough SJ, Dumuid D, et al. Fitness, fatness and the reallocation of time between children’s daily movement behaviours: an analysis of compositional data. International Journal of Behavioral Nutrition and Physical Activity. 2017. 14:64 DOI:10.1186/s12966-017-0521-z
 * Noonan RJ, Fairclough SJ, et al. Context matters! sources of variability in weekend physical activity among families: a repeated measures study, BMC Public Health, 2017 April, doi: 10.1186/s12889-017-4232-9
 * Ramires et al. Physical activity levels objectively measured among older adults: a population-based study in a Southern city of Brazil. Int J Behav Nutr Phys Act. 2017; 14: 13. doi:  10.1186/s12966-017-0465-3
