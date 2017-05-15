@@ -1,6 +1,7 @@
 This is a non-exhaustive list of scientific publications using GGIR, using GGIR algorithms, or contributing to the development and evaluation of GGIR:
 
 ## 2017
+* Fairclough SJ, Dumuid D, et al. Fitness, fatness and the reallocation of time between children’s daily movement behaviours: an analysis of compositional data. International Journal of Behavioral Nutrition and Physical Activity201714:64 DOI: 10.1186/s12966-017-0521-z
 * Noonan RJ, Fairclough SJ, et al. Context matters! sources of variability in weekend physical activity among families: a repeated measures study, BMC Public Health, 2017 April, doi: 10.1186/s12889-017-4232-9
 * Ramires et al. Physical activity levels objectively measured among older adults: a population-based study in a Southern city of Brazil. Int J Behav Nutr Phys Act. 2017; 14: 13. doi:  10.1186/s12966-017-0465-3
 * Menai M, van Hees VT, et al. Accelerometer assessed moderate-to-vigorous physical activity and successful ageing: results from the Whitehall II study. Sci Rep. 2017 Apr 3;8:45772. doi: 10.1038/srep45772.
