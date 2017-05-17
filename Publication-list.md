@@ -1,4 +1,4 @@
-This is a non-exhaustive list of scientific publications using GGIR, using GGIR's algorithms, or contributing to the development and evaluation of GGIR including research on optimal parameter configurations:
+This is a non-exhaustive list of scientific publications using GGIR, scientific publications using GGIR's algorithms, or contributing to the development and evaluation of GGIR:
 
 ## 2017
 * Taylor SL, Curry, et al. Predictors of Segmented School Day Physical Activity and Sedentary Time in Children from a Northwest England Low-Income Community. _Int J Environ Res Public Health_. 2017 May 16;14(5). pii: E534. doi: 10.3390/ijerph14050534.
