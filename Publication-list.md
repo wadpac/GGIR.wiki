@@ -38,7 +38,7 @@ This is a non-exhaustive list
 * Sabia, S. et al. Association Between Questionnaire- and Accelerometer-Assessed Physical Activity: The Role of Sociodemographic Factors. _Am. J. Epidemiol_. 2014. doi:10.1093/aje/kwt330
 
 
-# Publications contributing to the development and evaluation of GGIR:
+# Scientific publications contributing to the development or evaluation of GGIR:
 
 ## 2016
 * Rowlands, A.V. et al (2016). Moving forward with backwards compatibility: Translating wrist accelerometer data. _Medicine and Science in Sport and Exercise_. DOI: 10.1249/MSS.0000000000001015
