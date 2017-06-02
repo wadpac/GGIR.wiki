@@ -3,6 +3,7 @@ This is a non-exhaustive list of scientific publications using GGIR, scientific 
 ## 2017
 
 * Bachasson D, Landon-Cardinal O, et al. Physical Activity Monitoring: A Promising Outcome Measure in Idiopathic Inflammatory Myopathies. _Neurology_. 2017 May 31. pii: 10.1212/WNL.0000000000004061. doi: 10.1212/WNL.0000000000004061.
+* Atkins C, Baxter M, et al. Measuring sedentary behaviors in patients with idiopathic pulmonary fibrosis using wrist-worn accelerometers. _Clin Respir J_. 2016 Dec 7. doi: 10.1111/crj.12589.
 * Taylor SL, Curry, et al. Predictors of Segmented School Day Physical Activity and Sedentary Time in Children from a Northwest England Low-Income Community. _Int J Environ Res Public Health_. 2017 May 16;14(5). pii: E534. doi: 10.3390/ijerph14050534.
 * Richardson AS, Troxel WM, One size doesn’t fit all: cross-sectional associations between neighborhood walkability, crime and physical activity depends on age and sex of residents. _BMC Public Health_. 2017. 17:97. DOI: 10.1186/s12889-016-3959-z
 * Lloyd J, Creanor S, et al. Trial baseline characteristics of a cluster randomised controlled trial of a school-located obesity prevention programme; the Healthy Lifestyles Programme (HeLP) trial. _BMC Public Health_. 2017. 17:291  DOI: 10.1186/s12889-017-4196-9
