@@ -3,6 +3,7 @@
 This is a non-exhaustive list
 
 ## 2017
+* Kim Y, Hibbing P, et al. Surveillance of Youth Physical Activity and Sedentary Behavior With Wrist Accelerometry. _American journal of preventive medicine_ 2017, 25(6): 872-79. doi: 10.1016/j.amepre.2017.01.012.
 * Bachasson D, Landon-Cardinal O, et al. Physical Activity Monitoring: A Promising Outcome Measure in Idiopathic Inflammatory Myopathies. _Neurology_. 2017 May 31. pii: 10.1212/WNL.0000000000004061. doi: 10.1212/WNL.0000000000004061.
 * Nakamura PM, Mielke GI, et al. Physical Activity Throughout Adolescence and Hba1c in Early Adulthood: Birth Cohort Study. _J Phys Act Health_. 2017 May;14(5):375-381. doi: 10.1123/jpah.2016-0245. Epub 2017 Feb 7.
 * Atkins C, Baxter M, et al. Measuring sedentary behaviors in patients with idiopathic pulmonary fibrosis using wrist-worn accelerometers. _Clin Respir J_. 2016 Dec 7. doi: 10.1111/crj.12589.
