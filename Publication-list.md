@@ -1,4 +1,4 @@
-# Scientific publications using GGIR or its algorithms:
+# Academic publications using GGIR or GGIR's algorithms:
 
 This is a non-exhaustive list
 
@@ -39,7 +39,7 @@ This is a non-exhaustive list
 2. Sabia, S. et al. Association Between Questionnaire- and Accelerometer-Assessed Physical Activity: The Role of Sociodemographic Factors. _Am. J. Epidemiol_. 2014. doi:10.1093/aje/kwt330
 
 
-# Scientific publications contributing to the development or evaluation of GGIR:
+# Academic publications contributing to the development or evaluation of GGIR:
 
 1. van Hees et al. Estimation of daily energy expenditure in pregnant and non-pregnant women using a wrist-worn tri-axial accelerometer. _2011_ ;6(7):e22922. doi: 10.1371/journal.pone.0022922.
 2. van Hees et al. Separating movement and gravity components in an acceleration signal and implications for the assessment of human daily physical activity. _PLoS One_. 2013 Apr 23;8(4):e61691. doi: 10.1371/journal.pone.0061691.
