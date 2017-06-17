@@ -3,7 +3,7 @@
 This is a non-exhaustive list
 
 ## 2017
-1. Koolhaas CM, van Rooij FJA, et al. Objective Measures of Activity in the Elderly: Distribution and Associations With Demographic and Health Factors. _J Am Med Dir Assoc._ 2017 June. doi: 10.1016/j.jamda.2017.04.017 (paper uses GGIR, but authors forgot to report this in the article)
+1. Koolhaas CM, van Rooij FJA, et al. Objective Measures of Activity in the Elderly: Distribution and Associations With Demographic and Health Factors. _J Am Med Dir Assoc._ 2017 June. doi: 10.1016/j.jamda.2017.04.017 (paper uses GGIR, but authors forgot to report this)
 2. Kim Y, Hibbing P, et al. Surveillance of Youth Physical Activity and Sedentary Behavior With Wrist Accelerometry. _American journal of preventive medicine_ 2017, 25(6): 872-79. doi: 10.1016/j.amepre.2017.01.012.
 3. Bachasson D, Landon-Cardinal O, et al. Physical Activity Monitoring: A Promising Outcome Measure in Idiopathic Inflammatory Myopathies. _Neurology_. 2017 May 31. pii: 10.1212/WNL.0000000000004061. doi: 10.1212/WNL.0000000000004061.
 4. Nakamura PM, Mielke GI, et al. Physical Activity Throughout Adolescence and Hba1c in Early Adulthood: Birth Cohort Study. _J Phys Act Health_. 2017 May;14(5):375-381. doi: 10.1123/jpah.2016-0245. Epub 2017 Feb 7.
