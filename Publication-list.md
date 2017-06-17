@@ -3,7 +3,7 @@
 This is a non-exhaustive list
 
 ## 2017
-1. Koolhaas CM, van Rooij FJA, et al. Objective Measures of Activity in the Elderly: Distribution and Associations With Demographic and Health Factors. _J Am Med Dir Assoc._ 2017 June. doi: 10.1016/j.jamda.2017.04.017 (they did use GGIR, but forgot to report it in the article)
+1. Koolhaas CM, van Rooij FJA, et al. Objective Measures of Activity in the Elderly: Distribution and Associations With Demographic and Health Factors. _J Am Med Dir Assoc._ 2017 June. doi: 10.1016/j.jamda.2017.04.017 (paper uses GGIR, but authors forgot to report this in the article)
 2. Kim Y, Hibbing P, et al. Surveillance of Youth Physical Activity and Sedentary Behavior With Wrist Accelerometry. _American journal of preventive medicine_ 2017, 25(6): 872-79. doi: 10.1016/j.amepre.2017.01.012.
 3. Bachasson D, Landon-Cardinal O, et al. Physical Activity Monitoring: A Promising Outcome Measure in Idiopathic Inflammatory Myopathies. _Neurology_. 2017 May 31. pii: 10.1212/WNL.0000000000004061. doi: 10.1212/WNL.0000000000004061.
 4. Nakamura PM, Mielke GI, et al. Physical Activity Throughout Adolescence and Hba1c in Early Adulthood: Birth Cohort Study. _J Phys Act Health_. 2017 May;14(5):375-381. doi: 10.1123/jpah.2016-0245. Epub 2017 Feb 7.
@@ -29,32 +29,23 @@ This is a non-exhaustive list
 6. Fairclough SJ et al Wear Compliance and Activity in Children Wearing Wrist- and Hip-Mounted Accelerometers. _Med Sci Sports Exerc_. 2016 Feb;48(2):245–53. doi: 10.1249/MSS.0000000000000771.
 
 ## 2015
-23. Bell, J. A. et al. Healthy obesity and objective physical activity. _Am. J. Clin. Nutr._ 2015. doi:10.3945/ajcn.115.110924
-24. Esteban-Cornejo, I. et al. Physical Activity throughout Adolescence and Cognitive Performance at 18 Years of Age. _Med. Sci. Sports Exerc._ 2015. 47, 2552–7.
-25. Horta, B. L. et al. Objectively measured physical activity and sedentary-time are associated with arterial stiffness in Brazilian young adults. _Atherosclerosis_. 2015. 243, 148–54.
-26. Sabia, S. et al. Physical Activity and Adiposity Markers at Older Ages: Accelerometer Vs Questionnaire Data. _J. Am. Med. Dir. Assoc._ 16, 438.e7–438.e13 (2015).
+1. Bell, J. A. et al. Healthy obesity and objective physical activity. _Am. J. Clin. Nutr._ 2015. doi:10.3945/ajcn.115.110924
+2. Esteban-Cornejo, I. et al. Physical Activity throughout Adolescence and Cognitive Performance at 18 Years of Age. _Med. Sci. Sports Exerc._ 2015. 47, 2552–7.
+3. Horta, B. L. et al. Objectively measured physical activity and sedentary-time are associated with arterial stiffness in Brazilian young adults. _Atherosclerosis_. 2015. 243, 148–54.
+4. Sabia, S. et al. Physical Activity and Adiposity Markers at Older Ages: Accelerometer Vs Questionnaire Data. _J. Am. Med. Dir. Assoc._ 16, 438.e7–438.e13 (2015).
 
 ## 2014
-27. da Silva, I. C. et al. Physical activity levels in three Brazilian birth cohorts as assessed with raw triaxial wrist accelerometry. _Int. J. Epidemiol_. 2014.  Dec;43(6):1959-68. doi: 10.1093/ije/dyu203.
-28. Sabia, S. et al. Association Between Questionnaire- and Accelerometer-Assessed Physical Activity: The Role of Sociodemographic Factors. _Am. J. Epidemiol_. 2014. doi:10.1093/aje/kwt330
+1. da Silva, I. C. et al. Physical activity levels in three Brazilian birth cohorts as assessed with raw triaxial wrist accelerometry. _Int. J. Epidemiol_. 2014.  Dec;43(6):1959-68. doi: 10.1093/ije/dyu203.
+2. Sabia, S. et al. Association Between Questionnaire- and Accelerometer-Assessed Physical Activity: The Role of Sociodemographic Factors. _Am. J. Epidemiol_. 2014. doi:10.1093/aje/kwt330
 
 
 # Scientific publications contributing to the development or evaluation of GGIR:
 
-## 2016
-* Rowlands, A.V. et al (2016). Moving forward with backwards compatibility: Translating wrist accelerometer data. _Medicine and Science in Sport and Exercise_. DOI: 10.1249/MSS.0000000000001015
-* Hildebrand M et al. Evaluation of raw acceleration sedentary thresholds in children and adults. _Scand J Med Sci Sports_. 2016 Nov 22. doi: 10.1111/sms.12795.
-* Rowlands AV et al. Raw Accelerometer Data Analysis with GGIR R-package: Does Accelerometer Brand Matter? _Med Sci Sports Exerc_. 2016 Oct;48(10):1935–41
-
-## 2015
-* van Hees et al. A Novel, Open Access Method to Assess Sleep Duration Using a Wrist-Worn Accelerometer. _PLoS One_. 2015 Nov 16;10(11):e0142533. doi: 10.1371/journal.pone.0142533. eCollection 2015.
-
-## 2014
-* van Hees et al. Autocalibration of accelerometer data for free-living physical activity assessment using local gravity and temperature: an evaluation on four continents. _J Appl Physiol_. 2014 Oct 1;117(7):738–44.
-* Hildebrand M et al. Age group comparability of raw accelerometer output from wrist- and hip-worn monitors. _Med Sci Sports Exerc_. 2014 Sep;46(9):1816–24. doi: 10.1249/MSS.0000000000000289.
-
-## 2013
-* van Hees et al. Separating movement and gravity components in an acceleration signal and implications for the assessment of human daily physical activity. _PLoS One_. 2013 Apr 23;8(4):e61691. doi: 10.1371/journal.pone.0061691.
-
-## 2011
-* van Hees et al. Estimation of daily energy expenditure in pregnant and non-pregnant women using a wrist-worn tri-axial accelerometer. _2011_ ;6(7):e22922. doi: 10.1371/journal.pone.0022922.
+1. van Hees et al. Estimation of daily energy expenditure in pregnant and non-pregnant women using a wrist-worn tri-axial accelerometer. _2011_ ;6(7):e22922. doi: 10.1371/journal.pone.0022922.
+2. van Hees et al. Separating movement and gravity components in an acceleration signal and implications for the assessment of human daily physical activity. _PLoS One_. 2013 Apr 23;8(4):e61691. doi: 10.1371/journal.pone.0061691.
+3. Hildebrand M et al. Age group comparability of raw accelerometer output from wrist- and hip-worn monitors. _Med Sci Sports Exerc_. 2014 Sep;46(9):1816–24. doi: 10.1249/MSS.0000000000000289.
+4. van Hees et al. Autocalibration of accelerometer data for free-living physical activity assessment using local gravity and temperature: an evaluation on four continents. _J Appl Physiol_. 2014 Oct 1;117(7):738–44.
+5. van Hees et al. A Novel, Open Access Method to Assess Sleep Duration Using a Wrist-Worn Accelerometer. _PLoS One_. 2015 Nov 16;10(11):e0142533. doi: 10.1371/journal.pone.0142533. eCollection 2015.
+6. Hildebrand M et al. Evaluation of raw acceleration sedentary thresholds in children and adults. _Scand J Med Sci Sports_. 2016 Nov 22. doi: 10.1111/sms.12795.
+7. Rowlands AV et al. Raw Accelerometer Data Analysis with GGIR R-package: Does Accelerometer Brand Matter? _Med Sci Sports Exerc_. 2016 Oct;48(10):1935–41
+8. Rowlands, A.V. et al (2016). Moving forward with backwards compatibility: Translating wrist accelerometer data. _Medicine and Science in Sport and Exercise_. DOI: 10.1249/MSS.0000000000001015
