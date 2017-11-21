@@ -22,6 +22,7 @@ This is a non-exhaustive list
 17. Bradley AJ, Webb-Mitchell R, et al Sleep and circadian rhythm disturbance in bipolar disorder. Psychological Medicine 2017 Fenbruary, DOI: 10.1017/S0033291717000186
 18. Knuth AG et al. Objectively-measured physical activity in children is influenced by social indicators rather than biological lifecourse factors: Evidence from a Brazilian cohort. _Prev Med_. 2017 April. 97:40-40 doi: 10.1016/j.ypmed.2016.12.051.
 19. Afshar et al. Changes in physical activity after bariatric surgery: using objective and self-reported measures. _Surg Obes Relat Dis_. 2017 March. doi: 10.1016/j.soard.2016.09.012.
+20. Rowlands A V, Mirkes EM, et al. (2017). Accelerometer-assessed Physical Activity in Epidemiology: Are Monitors Equivalent? _Medicine and Science in Sport and Exercise_ doi: 10.1249/MSS.0000000000001435.
 
 ## 2016
 1. Duncan MJ et al. Balanced: a randomised trial examining the efficacy of two self-monitoring methods for an app-basedmulti-behaviour intervention to improve physical activity, sitting and sleep in adults. _BMC Public Health_. 2016 Jul 30;16:670. doi: 10.1186/s12889–016–3256-x.
@@ -52,6 +53,6 @@ This is a non-exhaustive list
 6. Hildebrand M et al. Evaluation of raw acceleration sedentary thresholds in children and adults. _Scand J Med Sci Sports_. 2016 Nov 22. doi: 10.1111/sms.12795.
 7. Rowlands AV et al. Raw Accelerometer Data Analysis with GGIR R-package: Does Accelerometer Brand Matter? _Med Sci Sports Exerc_. 2016 Oct;48(10):1935–41
 8. Rowlands, A.V. et al (2016). Moving forward with backwards compatibility: Translating wrist accelerometer data. _Medicine and Science in Sport and Exercise_ doi: 10.1249/MSS.0000000000001015
-9. Rowlands A V, Mirkes EM, et al. (2017). Accelerometer-assessed Physical Activity in Epidemiology: Are Monitors Equivalent? _Medicine and Science in Sport and Exercise_ doi: 10.1249/MSS.0000000000001435.
+
 
 
