@@ -51,4 +51,7 @@ This is a non-exhaustive list
 5. van Hees et al. A Novel, Open Access Method to Assess Sleep Duration Using a Wrist-Worn Accelerometer. _PLoS One_. 2015 Nov 16;10(11):e0142533. doi: 10.1371/journal.pone.0142533. eCollection 2015.
 6. Hildebrand M et al. Evaluation of raw acceleration sedentary thresholds in children and adults. _Scand J Med Sci Sports_. 2016 Nov 22. doi: 10.1111/sms.12795.
 7. Rowlands AV et al. Raw Accelerometer Data Analysis with GGIR R-package: Does Accelerometer Brand Matter? _Med Sci Sports Exerc_. 2016 Oct;48(10):1935–41
-8. Rowlands, A.V. et al (2016). Moving forward with backwards compatibility: Translating wrist accelerometer data. _Medicine and Science in Sport and Exercise_. DOI: 10.1249/MSS.0000000000001015
+8. Rowlands, A.V. et al (2016). Moving forward with backwards compatibility: Translating wrist accelerometer data. _Medicine and Science in Sport and Exercise_ doi: 10.1249/MSS.0000000000001015
+9. Rowlands A V, Mirkes EM, et al. (2017). Accelerometer-assessed Physical Activity in Epidemiology: Are Monitors Equivalent? _Medicine and Science in Sport and Exercise_ doi: 10.1249/MSS.0000000000001435.
+
+
