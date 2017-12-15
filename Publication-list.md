@@ -1,4 +1,4 @@
-# Academic publications using GGIR or GGIR's algorithms:
+# Academic publications using GGIR:
 
 This is a non-exhaustive list
 
