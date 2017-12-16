@@ -34,9 +34,8 @@ This is a non-exhaustive list
 1. Duncan MJ et al. Balanced: a randomised trial examining the efficacy of two self-monitoring methods for an app-basedmulti-behaviour intervention to improve physical activity, sitting and sleep in adults. _BMC Public Health_. 2016 Jul 30;16:670. doi: 10.1186/s12889–016–3256-x.
 2. Charman et al The effect of percutaneous coronary intervention on habitual physical activity in older patients. _BMC Cardiovasc Disord_. 2016 Dec 3;16(1):248.
 3. Hiden et al Prediction of workflow execution time using provenance traces: practical applications in medical data processing. _IEEE eScience Conference_, Baltimore 2016
-4. Noonan RJ,et al. Comparison of children’s free-living physical activity derived from wrist and hip raw accelerations during the segmented week. _Journal of Sports Sciences_ 2016:1–6.
-5. Bakrania, K., et al (2016). Developing and validating intensity-based thresholds on raw accelerometer data for discriminating between sedentary behaviours and light-intensity physical activities: a MAD approach. _PLoS One_. 11(10): e0164045. doi:10.1371/journal.pone.0164045
-6. Fairclough SJ et al Wear Compliance and Activity in Children Wearing Wrist- and Hip-Mounted Accelerometers. _Med Sci Sports Exerc_. 2016 Feb;48(2):245–53. doi: 10.1249/MSS.0000000000000771.
+4. Bakrania, K., et al (2016). Developing and validating intensity-based thresholds on raw accelerometer data for discriminating between sedentary behaviours and light-intensity physical activities: a MAD approach. _PLoS One_. 11(10): e0164045. doi:10.1371/journal.pone.0164045
+5. Fairclough SJ et al Wear Compliance and Activity in Children Wearing Wrist- and Hip-Mounted Accelerometers. _Med Sci Sports Exerc_. 2016 Feb;48(2):245–53. doi: 10.1249/MSS.0000000000000771.
 
 ## 2015
 1. Bell, J. A. et al. Healthy obesity and objective physical activity. _Am. J. Clin. Nutr._ 2015. doi:10.3945/ajcn.115.110924
