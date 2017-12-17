@@ -1,4 +1,4 @@
-# Academic publications using GGIR:
+# Peer-reviewed academic publications using GGIR:
 
 This is a non-exhaustive list
 
