@@ -12,7 +12,7 @@ This is a non-exhaustive list
 7. Chevance G., Caudroit J., Do implicit attitudes toward physical activity and sedentary behavior prospectively predict objective physical activity among persons with obesity? _Journal of Behavioral Medicine_, 2017. DOI: 10.1007/s10865-017-9881-8
 8. Stiles VH, Metcalf BS, et al. A small amount of precisely measured high-intensity habitual physical activity predicts bone health in pre- and post-menopausal women in UK Biobank. _Int J Epidemiol_ 29 June 2017. DOI: https://doi.org/10.1093/ije/dyx08
 9. Atkins C, Baxter M, et al. Measuring sedentary behaviors in patients with idiopathic pulmonary fibrosis using wrist-worn accelerometers. _The Clinical Respiratory Journal_ 8 January 2017. DOI: 10.1111/crj.12589
-10. Koolhaas CM, van Rooij FJA, et al. Objective Measures of Activity in the Elderly: Distribution and Associations With Demographic and Health Factors. _J Am Med Dir Assoc._ 2017 June. doi: 10.1016/j.jamda.2017.04.017 (Note: this paper used partially a replication of GGIR and partially GGIR)
+10. Koolhaas CM, van Rooij FJA, et al. Objective Measures of Activity in the Elderly: Distribution and Associations With Demographic and Health Factors. _J Am Med Dir Assoc._ 2017 June. doi: 10.1016/j.jamda.2017.04.017 (Note: authors confirmed that GGIR was used, but this was accidentally not reported in the manuscript)
 11. Kim Y, Hibbing P, et al. Surveillance of Youth Physical Activity and Sedentary Behavior With Wrist Accelerometry. _American journal of preventive medicine_ 2017, 25(6): 872-79. doi: 10.1016/j.amepre.2017.01.012.
 12. Bachasson D, Landon-Cardinal O, et al. Physical Activity Monitoring: A Promising Outcome Measure in Idiopathic Inflammatory Myopathies. _Neurology_. 2017 May 31. pii: 10.1212/WNL.0000000000004061. doi: 10.1212/WNL.0000000000004061.
 13. Nakamura PM, Mielke GI, et al. Physical Activity Throughout Adolescence and Hba1c in Early Adulthood: Birth Cohort Study. _J Phys Act Health_. 2017 May;14(5):375-381. doi: 10.1123/jpah.2016-0245. Epub 2017 Feb 7.
@@ -23,11 +23,10 @@ This is a non-exhaustive list
 18. Noonan RJ, Fairclough SJ, et al. Context matters! sources of variability in weekend physical activity among families: a repeated measures study, _BMC Public Health_. 2017 April, doi: 10.1186/s12889-017-4232-9
 19. Ramires et al. Physical activity levels objectively measured among older adults: a population-based study in a Southern city of Brazil. _Int J Behav Nutr Phys Act_. 2017; 14: 13. doi:  10.1186/s12966-017-0465-3
 20. Menai M, van Hees VT, et al. Accelerometer assessed moderate-to-vigorous physical activity and successful ageing: results from the Whitehall II study. _Scientific Reports_. 2017 Apr 3;8:45772. doi: 10.1038/srep45772.
-21. Doherty A et al. Large Scale Population Assessment of Physical Activity Using Wrist Worn Accelerometers: The UK Biobank Study. _PLoSONE_. 2017 Feb 1;12(2):e0169649. doi: 10.1371/journal.pone.0169649 (Note: this paper used a replication of GGIR)
-22. Bradley AJ, Webb-Mitchell R, et al Sleep and circadian rhythm disturbance in bipolar disorder. Psychological Medicine 2017 Fenbruary, DOI: 10.1017/S0033291717000186
-23. Knuth AG et al. Objectively-measured physical activity in children is influenced by social indicators rather than biological lifecourse factors: Evidence from a Brazilian cohort. _Prev Med_. 2017 April. 97:40-40 doi: 10.1016/j.ypmed.2016.12.051.
-24. Afshar et al. Changes in physical activity after bariatric surgery: using objective and self-reported measures. _Surg Obes Relat Dis_. 2017 March. doi: 10.1016/j.soard.2016.09.012.
-25. Rowlands A V, Mirkes EM, et al. (2017). Accelerometer-assessed Physical Activity in Epidemiology: Are Monitors Equivalent? _Medicine and Science in Sport and Exercise_ doi: 10.1249/MSS.0000000000001435.
+21. Bradley AJ, Webb-Mitchell R, et al Sleep and circadian rhythm disturbance in bipolar disorder. Psychological Medicine 2017 Fenbruary, DOI: 10.1017/S0033291717000186
+22. Knuth AG et al. Objectively-measured physical activity in children is influenced by social indicators rather than biological lifecourse factors: Evidence from a Brazilian cohort. _Prev Med_. 2017 April. 97:40-40 doi: 10.1016/j.ypmed.2016.12.051.
+23. Afshar et al. Changes in physical activity after bariatric surgery: using objective and self-reported measures. _Surg Obes Relat Dis_. 2017 March. doi: 10.1016/j.soard.2016.09.012.
+24. Rowlands A V, Mirkes EM, et al. (2017). Accelerometer-assessed Physical Activity in Epidemiology: Are Monitors Equivalent? _Medicine and Science in Sport and Exercise_ doi: 10.1249/MSS.0000000000001435.
 
 ## 2016
 1. Duncan MJ et al. Balanced: a randomised trial examining the efficacy of two self-monitoring methods for an app-basedmulti-behaviour intervention to improve physical activity, sitting and sleep in adults. _BMC Public Health_. 2016 Jul 30;16:670. doi: 10.1186/s12889–016–3256-x.
@@ -59,4 +58,5 @@ This is a non-exhaustive list
 8. Rowlands, A.V. et al (2016). Moving forward with backwards compatibility: Translating wrist accelerometer data. _Medicine and Science in Sport and Exercise_ doi: 10.1249/MSS.0000000000001015
 
 
-
+# Papers that used a partial replication of GGIR in a different programming language:
+1. Doherty A et al. Large Scale Population Assessment of Physical Activity Using Wrist Worn Accelerometers: The UK Biobank Study. _PLoSONE_. 2017 Feb 1;12(2):e0169649. doi: 10.1371/journal.pone.0169649
