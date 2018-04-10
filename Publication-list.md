@@ -3,10 +3,11 @@
 This is a non-exhaustive list, and mostly limited to open access publications for which we could check that GGIR was used.
 
 ## 2018
-1. Phelan S, Wing RR, et al. Randomized controlled clinical trial of behavioral lifestyle intervention with partial meal replacement to reduce excessive gestational weight gain. _The American Journal of Clinical Nutrition_, 2018, doi: https://doi.org/10.1093/ajcn/nqx043
-2. da Silva SG, Evenson KR, et al. Correlates of accelerometer‐assessed physical activity in pregnancy:The 2015 Pelotas (Brazil) Birth Cohort Study. _Scandinavian journal of medicine and science in sports_, 2018. doi: https://doi.org/10.1111/sms.13083
-3. Lloyd J, CStat SC, et al. Effectiveness of the Healthy Lifestyles Programme (HeLP) to prevent obesity in UK primary-school children: a cluster randomised controlled trial. _The Lancet Child & Adolescent Health_, 2018. doi: https://doi.org/10.1016/S2352-4642(17)30151-7
-4. Florez KR, Richardson AS, et al. The Power of Social Networks and Social Support in Promotion of Physical Activity and Body Mass Index among African American Adults. _SSM - Population Health_, 2018. https://doi.org/10.1016/j.ssmph.2018.03.004
+1. Gubelmann C, Heinzer R et al. Physical Activity is Associated with Higher Sleep Efficiency in the General Population: The CoLaus Study. _Sleep_, 2018, doi: 10.1093/sleep/zsy070
+2. Phelan S, Wing RR, et al. Randomized controlled clinical trial of behavioral lifestyle intervention with partial meal replacement to reduce excessive gestational weight gain. _The American Journal of Clinical Nutrition_, 2018, doi: https://doi.org/10.1093/ajcn/nqx043
+3. da Silva SG, Evenson KR, et al. Correlates of accelerometer‐assessed physical activity in pregnancy:The 2015 Pelotas (Brazil) Birth Cohort Study. _Scandinavian journal of medicine and science in sports_, 2018. doi: https://doi.org/10.1111/sms.13083
+4. Lloyd J, CStat SC, et al. Effectiveness of the Healthy Lifestyles Programme (HeLP) to prevent obesity in UK primary-school children: a cluster randomised controlled trial. _The Lancet Child & Adolescent Health_, 2018. doi: https://doi.org/10.1016/S2352-4642(17)30151-7
+5. Florez KR, Richardson AS, et al. The Power of Social Networks and Social Support in Promotion of Physical Activity and Body Mass Index among African American Adults. _SSM - Population Health_, 2018. https://doi.org/10.1016/j.ssmph.2018.03.004
 
 ## 2017
 1. Kwasnicka D, Vandelanotte C, et al. Comparing motivational, self-regulatory and habitual processes in a computer-tailored physical activity intervention in hospital employees - protocol for the PATHS randomised controlled trial. _BMC Public Health_, 2017. doi: 10.1186/s12889-017-4415-4.
