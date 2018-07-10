@@ -3,23 +3,27 @@
 This is a non-exhaustive list, and mostly limited to open access publications for which we could check that GGIR was used.
 
 ## 2018
-1. Horne S, Hay K et al. An evaluation of sleep disturbance on in-patient psychiatric units in the UK. _BJPsych Bulletin_, 2018, doi: 10.1192/bjb.2018.42
-2. Warehime S, Dinkel D et al. Postpartum physical activity and sleep levels in overweight, obese and normal-weight mothers, _British Journal of Midwifery_ 2018, doi: 10.12968/bjom.2018.26.6.400
-3. Norris M, Shepherd A et al. Physical activity, sleep, and fatigue in community dwelling Stroke Survivors _Scientific Reports_ 2018,  DOI:10.1038/s41598-018-26279-7
-4. Müller-Riemenschneider F, Petrunoff N et al. Prescribing Physical Activity in Parks to Improve Health and Wellbeing: Protocol of the Park Prescription Randomized Controlled Trial. _Int. J. Environ. Res. Public Health_ 2018, doi: 10.3390/ijerph15061154
-5. Bielemann RM, dos S Vaz J et al. Are consumption of dairy products and physical activity independently related to bone mineral density of 6-year-old children? Longitudinal and cross-sectional analyses in a birth cohort from Brazil, _Public Health Nutrition_ 2018, doi: 10.1017/S1368980018001258
-6. Taylor SL, Noonan RJ, et al. Evaluation of a Pilot School-Based Physical Activity Clustered Randomised Controlled Trial—Active Schools: Skelmersdale, _Int. J. Environ. Res. Public Health_, 2018, doi: 10.3390/ijerph15051011
-7. Owen M, Kerner C et al. The Feasibility of a Novel School Peer-Led Mentoring Model to Improve the Physical Activity Levels and Sedentary Time of Adolescent Girls: The Girls Peer Activity (G-PACT) Project. _MDPI_, 2018, doi: 10.3390/children5060067
-8. Harrington DM, Davies MJ et al. Effectiveness of the ‘Girls Active’ school-based physical activity programme: A cluster randomised controlled trial. _International Journal of Behavioral Nutrition and Physical Activity_, 2018, doi: 10.1186/s12966-018-0664-6
-9. Innerd P, Harrison R et al. Using open source accelerometer analysis to assess physical activity and sedentary behaviour in overweight and obese adults. _BMC Public Health_, 2018, doi: 10.1186/s12889-018-5215-1 
-10. Westbury LD, Dodds RM et al. Associations Between Objectively Measured Physical Activity, Body Composition and Sarcopenia: Findings from the Hertfordshire Sarcopenia Study (HSS), _Calcified tissue international_, 2018, doi:  0.1007/s00223-018-0413-5)
-11. McLellan G, Arthur R et al. Wear compliance, sedentary behaviour and activity in free-living children from hip-and wrist-mounted ActiGraph GT3X+ accelerometers,_Journal of Sport Science_, 2018, doi:10.1080/02640414.2018.1461322
-12. Gubelmann C, Heinzer R et al. Physical Activity is Associated with Higher Sleep Efficiency in the General Population: The CoLaus Study. _Sleep_, 2018, doi: 10.1093/sleep/zsy070
-13. Phelan S, Wing RR, et al. Randomized controlled clinical trial of behavioral lifestyle intervention with partial meal replacement to reduce excessive gestational weight gain. _The American Journal of Clinical Nutrition_, 2018, doi: 10.1093/ajcn/nqx043
-14. da Silva SG, Evenson KR, et al. Correlates of accelerometer‐assessed physical activity in pregnancy:The 2015 Pelotas (Brazil) Birth Cohort Study. _Scandinavian journal of medicine and science in sports_, 2018. doi: 10.1111/sms.13083
-15. Lloyd J, CStat SC, et al. Effectiveness of the Healthy Lifestyles Programme (HeLP) to prevent obesity in UK primary-school children: a cluster randomised controlled trial. _The Lancet Child & Adolescent Health_, 2018. doi: doi: 10.1016/S2352-4642(17)30151-7
-16. Florez KR, Richardson AS, et al. The Power of Social Networks and Social Support in Promotion of Physical Activity and Body Mass Index among African American Adults. _SSM - Population Health_, 2018. doi: 10.1016/j.ssmph.2018.03.004
-17. Lean ME, Leslie WS et al. Primary care-led weight management for remission of type 2 diabetes (DiRECT): an open-label, cluster-randomised trial._Lancet_, 2018 doi: 10.1016/S0140-6736(17)33102-1
+
+1. Lean MEJ, Leslie WS et al. Primary care-led weight management for remission of type 2 diabetes (DiRECT): an open-label, cluster-randomised trial. _Lancet_ 2018, doi: 10.1016/S0140-6736(17)33102-1
+2. Okkersen K, Jimenez-Moreno C et al. Cognitive behavioural therapy with optional graded exercise therapy in patients with severe fatigue with myotonic dystrophy type 1: a multicentre, single-blind, randomised trial, _Lancet Neurology_, 2018, doi: 10.1016/S1474-4422(18)30203-5.
+3. Cassidy S, Fuller H et al Accelerometer-derived physical activity in those with cardio-metabolic disease compared to healthy adults: a UK Biobank study of 52,556 participants, _Acta Diabetologica_, 2018, doi: 10.1007/s00592-018-1161-8
+4. Horne S, Hay K et al. An evaluation of sleep disturbance on in-patient psychiatric units in the UK. _BJPsych Bulletin_, 2018, doi: 10.1192/bjb.2018.42
+5. Warehime S, Dinkel D et al. Postpartum physical activity and sleep levels in overweight, obese and normal-weight mothers, _British Journal of Midwifery_ 2018, doi: 10.12968/bjom.2018.26.6.400
+6. Norris M, Shepherd A et al. Physical activity, sleep, and fatigue in community dwelling Stroke Survivors _Scientific Reports_ 2018,  DOI:10.1038/s41598-018-26279-7
+7. Müller-Riemenschneider F, Petrunoff N et al. Prescribing Physical Activity in Parks to Improve Health and Wellbeing: Protocol of the Park Prescription Randomized Controlled Trial. _Int. J. Environ. Res. Public Health_ 2018, doi: 10.3390/ijerph15061154
+8. Bielemann RM, dos S Vaz J et al. Are consumption of dairy products and physical activity independently related to bone mineral density of 6-year-old children? Longitudinal and cross-sectional analyses in a birth cohort from Brazil, _Public Health Nutrition_ 2018, doi: 10.1017/S1368980018001258
+9. Taylor SL, Noonan RJ, et al. Evaluation of a Pilot School-Based Physical Activity Clustered Randomised Controlled Trial—Active Schools: Skelmersdale, _Int. J. Environ. Res. Public Health_, 2018, doi: 10.3390/ijerph15051011
+10. Owen M, Kerner C et al. The Feasibility of a Novel School Peer-Led Mentoring Model to Improve the Physical Activity Levels and Sedentary Time of Adolescent Girls: The Girls Peer Activity (G-PACT) Project. _MDPI_, 2018, doi: 10.3390/children5060067
+11. Harrington DM, Davies MJ et al. Effectiveness of the ‘Girls Active’ school-based physical activity programme: A cluster randomised controlled trial. _International Journal of Behavioral Nutrition and Physical Activity_, 2018, doi: 10.1186/s12966-018-0664-6
+12. Innerd P, Harrison R et al. Using open source accelerometer analysis to assess physical activity and sedentary behaviour in overweight and obese adults. _BMC Public Health_, 2018, doi: 10.1186/s12889-018-5215-1 
+13. Westbury LD, Dodds RM et al. Associations Between Objectively Measured Physical Activity, Body Composition and Sarcopenia: Findings from the Hertfordshire Sarcopenia Study (HSS), _Calcified tissue international_, 2018, doi:  0.1007/s00223-018-0413-5)
+14. McLellan G, Arthur R et al. Wear compliance, sedentary behaviour and activity in free-living children from hip-and wrist-mounted ActiGraph GT3X+ accelerometers,_Journal of Sport Science_, 2018, doi:10.1080/02640414.2018.1461322
+15. Gubelmann C, Heinzer R et al. Physical Activity is Associated with Higher Sleep Efficiency in the General Population: The CoLaus Study. _Sleep_, 2018, doi: 10.1093/sleep/zsy070
+16. Phelan S, Wing RR, et al. Randomized controlled clinical trial of behavioral lifestyle intervention with partial meal replacement to reduce excessive gestational weight gain. _The American Journal of Clinical Nutrition_, 2018, doi: 10.1093/ajcn/nqx043
+17. da Silva SG, Evenson KR, et al. Correlates of accelerometer‐assessed physical activity in pregnancy:The 2015 Pelotas (Brazil) Birth Cohort Study. _Scandinavian journal of medicine and science in sports_, 2018. doi: 10.1111/sms.13083
+18. Lloyd J, CStat SC, et al. Effectiveness of the Healthy Lifestyles Programme (HeLP) to prevent obesity in UK primary-school children: a cluster randomised controlled trial. _The Lancet Child & Adolescent Health_, 2018. doi: doi: 10.1016/S2352-4642(17)30151-7
+19. Florez KR, Richardson AS, et al. The Power of Social Networks and Social Support in Promotion of Physical Activity and Body Mass Index among African American Adults. _SSM - Population Health_, 2018. doi: 10.1016/j.ssmph.2018.03.004
+20. Lean ME, Leslie WS et al. Primary care-led weight management for remission of type 2 diabetes (DiRECT): an open-label, cluster-randomised trial._Lancet_, 2018 doi: 10.1016/S0140-6736(17)33102-1
 
 ## 2017
 1. Kwasnicka D, Vandelanotte C, et al. Comparing motivational, self-regulatory and habitual processes in a computer-tailored physical activity intervention in hospital employees - protocol for the PATHS randomised controlled trial. _BMC Public Health_, 2017. doi: 10.1186/s12889-017-4415-4.
