@@ -23,7 +23,6 @@ This is a non-exhaustive list, and mostly limited to open access publications fo
 17. da Silva SG, Evenson KR, et al. Correlates of accelerometer‐assessed physical activity in pregnancy:The 2015 Pelotas (Brazil) Birth Cohort Study. _Scandinavian journal of medicine and science in sports_, 2018. doi: 10.1111/sms.13083
 18. Lloyd J, CStat SC, et al. Effectiveness of the Healthy Lifestyles Programme (HeLP) to prevent obesity in UK primary-school children: a cluster randomised controlled trial. _The Lancet Child & Adolescent Health_, 2018. doi: doi: 10.1016/S2352-4642(17)30151-7
 19. Florez KR, Richardson AS, et al. The Power of Social Networks and Social Support in Promotion of Physical Activity and Body Mass Index among African American Adults. _SSM - Population Health_, 2018. doi: 10.1016/j.ssmph.2018.03.004
-20. Lean ME, Leslie WS et al. Primary care-led weight management for remission of type 2 diabetes (DiRECT): an open-label, cluster-randomised trial._Lancet_, 2018 doi: 10.1016/S0140-6736(17)33102-1
 
 ## 2017
 1. Kwasnicka D, Vandelanotte C, et al. Comparing motivational, self-regulatory and habitual processes in a computer-tailored physical activity intervention in hospital employees - protocol for the PATHS randomised controlled trial. _BMC Public Health_, 2017. doi: 10.1186/s12889-017-4415-4.
