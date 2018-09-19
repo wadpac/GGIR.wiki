@@ -6,7 +6,7 @@ This is a non-exhaustive list, and mostly limited to open access publications fo
 
 1. Chapman JJ, Suetani S, et al. Protocol for a randomised controlled trial of interventions to promote adoption and maintenance of physical activity in adults with mental illness. _BMJ Open_, 2018. doi: 10.1136/bmjopen-2018-023460
 2. Pérez-López J, Benavente-Marín JC, et al. Duración de sueño en personas mayores con síndrome metabólico. _RICCAFD_ _doi: 10.24310/riccafd.2018.v7i2.5096
-3. Horne S, Hay K, An evaluation of sleep disturbance on in-patient psychiatric units in the UK. _BJPsych Bulletin_ 2018, doi: 10.1192/bjb.2018.42P
+3. Horne S, Hay K, An evaluation of sleep disturbance on in-patient psychiatric units in the UK. _BJPsych Bulletin_ 2018, doi: 10.1192/bjb.2018.42
 4. Shepherd AI, Pulsford R, et al. Physical activity, sleep, and fatigue in community dwelling Stroke Survivors. _Scientific Reports_ 2018, doi: 10.1038/s41598-018-26279-7
 5. Miller A, Eather N, et al. Associations of object control motor skill proficiency, game play competence, physical activity and cardiorespiratory fitness among primary school children. _Journal of Sports Sciences_ 2018, doi: 10.1080/02640414.2018.1488384 
 6. Jimenez-Moreno AC, Charman SJ, et al. Analyzing walking speeds with ankle and wrist worn accelerometers in a cohort with myotonic dystrophy. _Disbility and Rehabilitation_ 2018, doi: 10.1080/09638288.2018.1482376
