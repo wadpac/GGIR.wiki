@@ -3,7 +3,6 @@
 This is a non-exhaustive list, and mostly limited to open access publications for which we could check that GGIR was used.
 
 ## 2018
-
 1. Chapman JJ, Suetani S, et al. Protocol for a randomised controlled trial of interventions to promote adoption and maintenance of physical activity in adults with mental illness. _BMJ Open_, 2018. doi: 10.1136/bmjopen-2018-023460
 2. Pérez-López J, Benavente-Marín JC, et al. Duración de sueño en personas mayores con síndrome metabólico. _RICCAFD_ _doi: 10.24310/riccafd.2018.v7i2.5096
 3. Horne S, Hay K, An evaluation of sleep disturbance on in-patient psychiatric units in the UK. _BJPsych Bulletin_ 2018, doi: 10.1192/bjb.2018.42
@@ -88,7 +87,7 @@ This is a non-exhaustive list, and mostly limited to open access publications fo
 6. Hildebrand M et al. Evaluation of raw acceleration sedentary thresholds in children and adults. _Scand J Med Sci Sports_. 2016 Nov 22. doi: 10.1111/sms.12795.
 7. Rowlands AV et al. Raw Accelerometer Data Analysis with GGIR R-package: Does Accelerometer Brand Matter? _Med Sci Sports Exerc_. 2016 Oct;48(10):1935–41
 8. Rowlands, A.V. et al (2016). Moving forward with backwards compatibility: Translating wrist accelerometer data. _Medicine and Science in Sport and Exercise_ doi: 10.1249/MSS.0000000000001015
-
+9. van Hees VT, Sabia S, et al. Estimating sleep parameters using an accelerometer without sleep diary. _Scientific Reports_ 2018. doi: 10.1038/s41598-018-31266-z.
 
 # Papers that used a partial replication of GGIR in a different programming language:
 1. Doherty A et al. Large Scale Population Assessment of Physical Activity Using Wrist Worn Accelerometers: The UK Biobank Study. _PLoSONE_. 2017 Feb 1;12(2):e0169649. doi: 10.1371/journal.pone.0169649
