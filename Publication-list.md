@@ -6,7 +6,6 @@ This is a non-exhaustive list, and mostly limited to open access publications fo
 1. Euler R, Yakes Jimenez E, et al. Rural–Urban Differences in Baseline Dietary Intake and Physical Activity Levels of Adolescents. _Preventing Chronic Disease_, 2019. doi: 10.5888/pcd16.180200
 
 ## 2018
-
 1. van de Langenberg D, Vlaanderen JJ, et al. Diet, Physical Activity, and Daylight Exposure Patterns in Night-Shift Workers and Day Workers. _Annals of Work Exposures and Health_, 2018. doi: 10.1093/annweh/wxy097
 2. Chandler J, Beets M et al. Wrist-Based Accelerometer Cut-Points to Identify Sedentary Time in 5–11-Year-Old Children.
 _Children_, 2018. doi: 10.3390/children5100137
@@ -55,6 +54,8 @@ _Children_, 2018. doi: 10.3390/children5100137
 45. da Silva SG, Evenson KR, et al. Correlates of accelerometer‐assessed physical activity in pregnancy:The 2015 Pelotas (Brazil) Birth Cohort Study. _Scandinavian journal of medicine and science in sports_, 2018. doi: 10.1111/sms.13083
 46. Lloyd J, CStat SC, et al. Effectiveness of the Healthy Lifestyles Programme (HeLP) to prevent obesity in UK primary-school children: a cluster randomised controlled trial. _The Lancet Child & Adolescent Health_, 2018. doi: doi: 10.1016/S2352-4642(17)30151-7
 47. Florez KR, Richardson AS, et al. The Power of Social Networks and Social Support in Promotion of Physical Activity and Body Mass Index among African American Adults. _SSM - Population Health_, 2018. doi: 10.1016/j.ssmph.2018.03.004
+48. Hurter L., Fairclough SJ, et al. Establishing Raw Acceleration Thresholds to Classify Sedentary and Stationary Behaviour in Children. _children_, 2018. doi: 10.3390/children5120172
+
 
 ## 2017
 1. Kwasnicka D, Vandelanotte C, et al. Comparing motivational, self-regulatory and habitual processes in a computer-tailored physical activity intervention in hospital employees - protocol for the PATHS randomised controlled trial. _BMC Public Health_, 2017. doi: 10.1186/s12889-017-4415-4.
@@ -111,6 +112,7 @@ _Children_, 2018. doi: 10.3390/children5100137
 7. Rowlands AV et al. Raw Accelerometer Data Analysis with GGIR R-package: Does Accelerometer Brand Matter? _Med Sci Sports Exerc_. 2016 Oct;48(10):1935–41
 8. Rowlands, A.V. et al (2016). Moving forward with backwards compatibility: Translating wrist accelerometer data. _Medicine and Science in Sport and Exercise_ doi: 10.1249/MSS.0000000000001015
 9. van Hees VT, Sabia S, et al. Estimating sleep parameters using an accelerometer without sleep diary. _Scientific Reports_ 2018. doi: 10.1038/s41598-018-31266-z.
+10. van Kuppevelt D, Heywood J, et al. Segmenting accelerometer data from daily life with unsupervised machine learning. _PLoSONE_, 2019. doi: 10.1371/journal.pone.0208692
 
 # Papers that used a partial replication of GGIR in a different programming language:
 1. Doherty A et al. Large Scale Population Assessment of Physical Activity Using Wrist Worn Accelerometers: The UK Biobank Study. _PLoSONE_. 2017 Feb 1;12(2):e0169649. doi: 10.1371/journal.pone.0169649
