@@ -5,6 +5,10 @@ This is a non-exhaustive list, and mostly limited to open access publications fo
 ## 2019
 1. Euler R, Yakes Jimenez E, et al. Rural–Urban Differences in Baseline Dietary Intake and Physical Activity Levels of Adolescents. _Preventing Chronic Disease_, 2019. doi: 10.5888/pcd16.180200
 2. Bradley AJ, Anderson KN, et al. The association between sleep and cognitive abnormalities in bipolar disorder. _Psychological Medicine_, 2019. doi: 10.1017/S0033291718004038
+3. Jones SE, Lane JM, et al. Genome-wide association analyses of chronotype in 697,828 individuals provides insights into circadian rhythms. _Nature Communications_, 2019. doi: 10.1038/s41467-018-08259-7
+4. Exel J, Mateus N, et al. Physical activity and sedentary behavior in amateur sports: master athletes are not free from prolonged sedentary time. _Sport Sciences for Health_, 2019. doi: 10.1007/s11332-019-00527-3
+5. Boddy LM, Noonan RJ, et al. The comparability of sedentary time estimates derived from wrist worn GENEActiv accelerometers and waist worn ActiGraph accelerometers in children. _JSAMS_, 2019. doi: 10.1016/j.jsams.2019.02.001
+
 
 ## 2018
 1. van de Langenberg D, Vlaanderen JJ, et al. Diet, Physical Activity, and Daylight Exposure Patterns in Night-Shift Workers and Day Workers. _Annals of Work Exposures and Health_, 2018. doi: 10.1093/annweh/wxy097
