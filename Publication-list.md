@@ -7,11 +7,10 @@ This is a non-exhaustive list, and mostly limited to open access publications fo
 2. Bradley AJ, Anderson KN, et al. The association between sleep and cognitive abnormalities in bipolar disorder. _Psychological Medicine_, 2019. doi: 10.1017/S0033291718004038
 3. Jones SE, Lane JM, et al. Genome-wide association analyses of chronotype in 697,828 individuals provides insights into circadian rhythms. _Nature Communications_, 2019. doi: 10.1038/s41467-018-08259-7
 4. Exel J, Mateus N, et al. Physical activity and sedentary behavior in amateur sports: master athletes are not free from prolonged sedentary time. _Sport Sciences for Health_, 2019. doi: 10.1007/s11332-019-00527-3
-5. Boddy LM, Noonan RJ, et al. The comparability of sedentary time estimates derived from wrist worn GENEActiv accelerometers and waist worn ActiGraph accelerometers in children. _JSAMS_, 2019. doi: 10.1016/j.jsams.2019.02.001
-6. Bielemann RM, Ramires VV, et al. Is vigorous-intensity physical activity required for improving bone mass in adolescence? Findings from a Brazilian birth cohort. _Osteoporosis International_, 2019. doi: 10.1007/s00198-019-04862-6
-7. Lane JM, Jones SE, et al. Biological and clinical insights from genetics of insomnia symptoms. _Nature Genetics_, doi: 10.1038/s41588-019-0361-7
-8. McLellan G, Arthur R, et al. Segmented sedentary time and physical activity patterns throughout the week from wrist-worn ActiGraph GT3X+ accelerometers among children 7-12 years old. _Journal of Sport and Health Science_, 2019. doi: 10.1016/j.jshs.2019.02.005
-
+5. Bielemann RM, Ramires VV, et al. Is vigorous-intensity physical activity required for improving bone mass in adolescence? Findings from a Brazilian birth cohort. _Osteoporosis International_, 2019. doi: 10.1007/s00198-019-04862-6
+6. Lane JM, Jones SE, et al. Biological and clinical insights from genetics of insomnia symptoms. _Nature Genetics_, doi: 10.1038/s41588-019-0361-7
+7. McLellan G, Arthur R, et al. Segmented sedentary time and physical activity patterns throughout the week from wrist-worn ActiGraph GT3X+ accelerometers among children 7-12 years old. _Journal of Sport and Health Science_, 2019. doi: 10.1016/j.jshs.2019.02.005
+8. Boddy LM, Noonan RJ, et al. The comparability of sedentary time estimates derived from wrist worn GENEActiv accelerometers and waist worn ActiGraph accelerometers in children. _JSAMS_, 2019. doi: 10.1016/j.jsams.2018.03.015
 
 ## 2018
 1. van de Langenberg D, Vlaanderen JJ, et al. Diet, Physical Activity, and Daylight Exposure Patterns in Night-Shift Workers and Day Workers. _Annals of Work Exposures and Health_, 2018. doi: 10.1093/annweh/wxy097
