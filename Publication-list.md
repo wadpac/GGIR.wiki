@@ -20,6 +20,8 @@ This is a non-exhaustive list, and mostly limited to open access publications fo
 14. Thewlis D, Bahl JS, et al. Objectively measured 24-hour activity profiles before and after total hip arthroplasty. _The Bone & Joint Journal_. 2019. doi: 10.1302/0301-620X.101B4.BJJ-2018-1240.R1
 15. Amaro-Gahete FJ, De-la-O Alejandro, et al. Effects of different exercise training programs on body composition: A randomized control trial. _Scan J of Med & Science in Sports_. 2019. doi: 10.1111/sms.13414
 16. Hausler N, Marques-Vidal P et al. Association between actigraphy-based sleep duration variability and cardiovascular risk factors – Results of a population-based study. _Sleep Medicine_. 2019. doi: 10.1016/j.sleep.2019.02.008.
+17. Gomez-Bruton A, Arenaza L, et al. Associations of dietary energy density with body composition and cardiometabolic risk in children with overweight and obesity: role of energy density calculations, under-reporting energy intake and physical activity. _British Journal of Nutrition_. 2019. doi: 10.1017/S0007114519000278.
+18. Amaro-Gahete FJ, De-la-O Alejandro, et al. Association of physical activity and fitness with S-Klotho plasma levels in middle-aged sedentary adults: The FIT-AGEING study. _Maturitas_. 2019. doi: 10.1016/j.maturitas.2019.02.001.
 
 ## 2018
 1. van de Langenberg D, Vlaanderen JJ, et al. Diet, Physical Activity, and Daylight Exposure Patterns in Night-Shift Workers and Day Workers. _Annals of Work Exposures and Health_, 2018. doi: 10.1093/annweh/wxy097
