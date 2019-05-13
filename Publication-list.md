@@ -11,7 +11,6 @@ This is a non-exhaustive list, and mostly limited to open access publications fo
 6. Lane JM, Jones SE, et al. Biological and clinical insights from genetics of insomnia symptoms. _Nature Genetics_, doi: 10.1038/s41588-019-0361-7
 7. McLellan G, Arthur R, et al. Segmented sedentary time and physical activity patterns throughout the week from wrist-worn ActiGraph GT3X+ accelerometers among children 7-12 years old. _Journal of Sport and Health Science_, 2019. doi: 10.1016/j.jshs.2019.02.005
 8. Boddy LM, Noonan RJ, et al. The comparability of sedentary time estimates derived from wrist worn GENEActiv accelerometers and waist worn ActiGraph accelerometers in children. _JSAMS_, 2019. doi: 10.1016/j.jsams.2018.03.015
-
 9. Zalewski BM, Szajewska H. No Effect of Glucomannan on Body Weight Reduction in Children and Adolescents with Overweight and Obesity: A Randomized Controlled Trial. _The Journal of Pediatrics_, 2019. doi: 10.1016/j.jpeds.2019.03.044
 10. Mavilidi MF, Lubans R, et al. Integrating physical activity into the primary school curriculum: rationale and study protocol for the “Thinking while Moving in English” cluster randomized controlled trial. _BMC Public Health_, 2019. doi: 10.1186/s12889-019-6635-2.
 11. da Silva BGC, da Silva IC, et al. Associations of physical activity and sedentary time with body composition in Brazilian young adults. _Scientific Reports_, 2019. doi: 10.1038/s41598-019-41935-2.
@@ -22,6 +21,8 @@ This is a non-exhaustive list, and mostly limited to open access publications fo
 16. Hausler N, Marques-Vidal P et al. Association between actigraphy-based sleep duration variability and cardiovascular risk factors – Results of a population-based study. _Sleep Medicine_. 2019. doi: 10.1016/j.sleep.2019.02.008.
 17. Gomez-Bruton A, Arenaza L, et al. Associations of dietary energy density with body composition and cardiometabolic risk in children with overweight and obesity: role of energy density calculations, under-reporting energy intake and physical activity. _British Journal of Nutrition_. 2019. doi: 10.1017/S0007114519000278.
 18. Amaro-Gahete FJ, De-la-O Alejandro, et al. Association of physical activity and fitness with S-Klotho plasma levels in middle-aged sedentary adults: The FIT-AGEING study. _Maturitas_. 2019. doi: 10.1016/j.maturitas.2019.02.001.
+19. Koopman‐Verhoeff ME, Serdarevic F. et al. Preschool family irregularity and the development of sleep problems in childhood: a longitudinal study. _The Journal of Child Psychology and Psychiatry_. 2019. doi: 10.1111/jcpp.13060
+
 
 ## 2018
 1. van de Langenberg D, Vlaanderen JJ, et al. Diet, Physical Activity, and Daylight Exposure Patterns in Night-Shift Workers and Day Workers. _Annals of Work Exposures and Health_, 2018. doi: 10.1093/annweh/wxy097
