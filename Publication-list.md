@@ -22,6 +22,8 @@ This is a non-exhaustive list, and mostly limited to open access publications fo
 17. Gomez-Bruton A, Arenaza L, et al. Associations of dietary energy density with body composition and cardiometabolic risk in children with overweight and obesity: role of energy density calculations, under-reporting energy intake and physical activity. _British Journal of Nutrition_. 2019. doi: 10.1017/S0007114519000278.
 18. Amaro-Gahete FJ, De-la-O Alejandro, et al. Association of physical activity and fitness with S-Klotho plasma levels in middle-aged sedentary adults: The FIT-AGEING study. _Maturitas_. 2019. doi: 10.1016/j.maturitas.2019.02.001.
 19. Koopman‐Verhoeff ME, Serdarevic F. et al. Preschool family irregularity and the development of sleep problems in childhood: a longitudinal study. _The Journal of Child Psychology and Psychiatry_. 2019. doi: 10.1111/jcpp.13060
+20. Plaza-Florido A,Migueles JH, et al. Heart Rate Is a Better Predictor of Cardiorespiratory Fitness Than Heart Rate Variability in Overweight/Obese Children: The ActiveBrains Project. _Front Physiol_. 2019. doi: 10.3389/fphys.2019.00510
+
 
 
 ## 2018
