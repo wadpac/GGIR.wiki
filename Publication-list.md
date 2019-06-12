@@ -76,7 +76,8 @@ _Children_, 2018. doi: 10.3390/children5100137
 46. Lloyd J, CStat SC, et al. Effectiveness of the Healthy Lifestyles Programme (HeLP) to prevent obesity in UK primary-school children: a cluster randomised controlled trial. _The Lancet Child & Adolescent Health_, 2018. doi: doi: 10.1016/S2352-4642(17)30151-7
 47. Florez KR, Richardson AS, et al. The Power of Social Networks and Social Support in Promotion of Physical Activity and Body Mass Index among African American Adults. _SSM - Population Health_, 2018. doi: 10.1016/j.ssmph.2018.03.004
 48. Hurter L., Fairclough SJ, et al. Establishing Raw Acceleration Thresholds to Classify Sedentary and Stationary Behaviour in Children. _children_, 2018. doi: 10.3390/children5120172
-
+49. Kerr J, Marinac CR et al. Comparison of Accelerometry Methods for Estimating Physical Activity, _Med Sci Sports Exerc._ 2017. doi: 10.1249/MSS.0000000000001124
+50. Montoye AHK, Westgate BS, et al. Cross-validation and out-of-sample testing of physical activity intensity predictions with a wrist-worn. _J Appl Phys_, 2018. doi: 10.1152/japplphysiol.00760.2017
 
 ## 2017
 1. Kwasnicka D, Vandelanotte C, et al. Comparing motivational, self-regulatory and habitual processes in a computer-tailored physical activity intervention in hospital employees - protocol for the PATHS randomised controlled trial. _BMC Public Health_, 2017. doi: 10.1186/s12889-017-4415-4.
@@ -110,6 +111,8 @@ _Children_, 2018. doi: 10.3390/children5100137
 3. Hiden et al Prediction of workflow execution time using provenance traces: practical applications in medical data processing. _IEEE eScience Conference_, Baltimore 2016
 4. Bakrania, K., et al (2016). Developing and validating intensity-based thresholds on raw accelerometer data for discriminating between sedentary behaviours and light-intensity physical activities: a MAD approach. _PLoS One_. 11(10): e0164045. doi:10.1371/journal.pone.0164045
 5. Fairclough SJ et al Wear Compliance and Activity in Children Wearing Wrist- and Hip-Mounted Accelerometers. _Med Sci Sports Exerc_. 2016 Feb;48(2):245–53. doi: 10.1249/MSS.0000000000000771.
+6. Bakrania K, Thomas Yates T, et al. Intensity Thresholds on Raw Acceleration Data: Euclidean Norm Minus One (ENMO) and Mean Amplitude Deviation (MAD) Approaches. _PLOS ONE_, 2016, doi: 10.1371/journal.pone.0164045
+
 
 ## 2015
 1. Bell, J. A. et al. Healthy obesity and objective physical activity. _Am. J. Clin. Nutr._ 2015. doi:10.3945/ajcn.115.110924
