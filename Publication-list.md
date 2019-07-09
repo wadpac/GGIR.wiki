@@ -1,6 +1,6 @@
 # Peer-reviewed academic publications using GGIR:
 
-This is a non-exhaustive list, and mostly limited to open access publications for which we could check that GGIR was used.
+This is a non-exhaustive list, and mostly limited to open access publications for which we could check that GGIR was used. Occassionally we come across publications where authors do not cite the GGIR software when GGIR is used. Software citation is important for making the research reproducible and to give credit to the efforts that go into the development and maintainance of Open Source software.
 
 ## 2019
 1. Euler R, Yakes Jimenez E, et al. Rural–Urban Differences in Baseline Dietary Intake and Physical Activity Levels of Adolescents. _Preventing Chronic Disease_, 2019. doi: 10.5888/pcd16.180200
