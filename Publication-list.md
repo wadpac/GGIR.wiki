@@ -27,7 +27,7 @@ This is a non-exhaustive list, and mostly limited to open access publications fo
 22. Rowlands AV, Sherar LB, et al. A data-driven, meaningful, easy to interpret, standardised accelerometer outcome variable for global surveillance. _Journal of Science and Med. in Sport_ 2019. doi: 10.1016/j.jsams.2019.06.016
 23. Papandreou C, Bullo M, et al. High sleep variability predicts a blunted weight loss response and short sleep duration a reduced decrease in waist circumference in the PREDIMED-Plus Trial. _Int J of Obesity_. 2019. doi: 10.1038/s41366-019-0401-5
 24. Marogel-Popa T, Cheta M, et al. Manual Cultivation Operations in Poplar Stands: A Characterization of Job Difficulty and Risks of Health Impairment. _Int J of Environmental Research and Public Health_ 2019. doi: 10.3390/ijerph16111911
-
+25. Richmond RC, Anderson EL, et al. Investigating causal relations between sleep traits and risk of breast cancer in women: mendelian randomisation study. _BMJ_ 2019. doi: 10.1136/bmj.l2327
 
 ## 2018
 1. van de Langenberg D, Vlaanderen JJ, et al. Diet, Physical Activity, and Daylight Exposure Patterns in Night-Shift Workers and Day Workers. _Annals of Work Exposures and Health_, 2018. doi: 10.1093/annweh/wxy097
