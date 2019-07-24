@@ -83,6 +83,9 @@ _Children_, 2018. doi: 10.3390/children5100137
 50. Montoye AHK, Westgate BS, et al. Cross-validation and out-of-sample testing of physical activity intensity predictions with a wrist-worn. _J Appl Phys_, 2018. doi: 10.1152/japplphysiol.00760.2017
 51. Khanna A, Jopson L, et al. Rituximab for the treatment of fatigue in primary biliary cholangitis (formerly
 primary biliary cirrhosis): a randomised controlled trial. _Efficacy Mech Eval_ 2018. doi: 10.3310/eme05020
+52. Lim SER, Dodds R, et al. Physical activity among hospitalised older people: insights from upper and lower limb accelerometry. _Aging Clin Exp Res._ 2018. doi: 10.1007/s40520-018-0930-0.
+
+
 
 ## 2017
 1. Kwasnicka D, Vandelanotte C, et al. Comparing motivational, self-regulatory and habitual processes in a computer-tailored physical activity intervention in hospital employees - protocol for the PATHS randomised controlled trial. _BMC Public Health_, 2017. doi: 10.1186/s12889-017-4415-4.
