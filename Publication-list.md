@@ -36,6 +36,7 @@ activity - as determined by 18F-FDG uptake, in young, sedentary adults. _Sleep_ 
 30. Panandreou C, Diaz-Lopez A, et al. Long Daytime Napping Is Associated with Increased Adiposity and Type 2 Diabetes in an Elderly Population with Metabolic Syndrome. _Journal of Clinical Medicine_. 2019. doi: 10.3390/jcm8071053
 31. Difrancesco S, Lamers F, et al. Sleep, circadian rhythm, and physical activity patterns in depressive and anxiety disorders: A 2‐week ambulatory assessment study. _Depression & Anxiety_, 2019. doi: 10.1002/da.22949
 32. Wang H, Lane JM, et al. Genome-wide association analysis of self-reported daytime sleepiness identifies 42 loci that suggest biological subtypes, _Nature Communications_ 2019. doi: 10.1038/s41467-019-11456-7
+33. Hausler N, Marques-Vidal P, et al. Does sleep predict next-day napping or does napping influence same-day nocturnal sleep? Results of a population-based ecological momentary assessment study. _Sleep Medicine_, 2019. doi: 10.1016/j.sleep.2019.04.014
 
 ## 2018
 1. van de Langenberg D, Vlaanderen JJ, et al. Diet, Physical Activity, and Daylight Exposure Patterns in Night-Shift Workers and Day Workers. _Annals of Work Exposures and Health_, 2018. doi: 10.1093/annweh/wxy097
