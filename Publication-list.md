@@ -27,8 +27,7 @@ This is a non-exhaustive list, and mostly limited to open access publications fo
 22. Rowlands AV, Sherar LB, et al. A data-driven, meaningful, easy to interpret, standardised accelerometer outcome variable for global surveillance. _Journal of Science and Med. in Sport_ 2019. doi: 10.1016/j.jsams.2019.06.016
 23. Papandreou C, Bullo M, et al. High sleep variability predicts a blunted weight loss response and short sleep duration a reduced decrease in waist circumference in the PREDIMED-Plus Trial. _Int J of Obesity_. 2019. doi: 10.1038/s41366-019-0401-5
 24. Richmond RC, Anderson EL, et al. Investigating causal relations between sleep traits and risk of breast cancer in women: mendelian randomisation study. _BMJ_ 2019. doi: 10.1136/bmj.l2327
-
-25 .Rowlands AV, Plekhanova T, et al. Providing a Basis for Harmonization of Accelerometer-Assessed Physical Activity Outcomes Across Epidemiological Datasets. _J for the Measurement of Phys Behavior_ 2019. doi: 10.1123/jmpb.2018-0073
+25. Rowlands AV, Plekhanova T, et al. Providing a Basis for Harmonization of Accelerometer-Assessed Physical Activity Outcomes Across Epidemiological Datasets. _J for the Measurement of Phys Behavior_ 2019. doi: 10.1123/jmpb.2018-0073
 26. Acosta FM, Sanchez-Delgao G, et al. Sleep duration and quality are not associated with brown adipose tissue volume or
 activity - as determined by 18F-FDG uptake, in young, sedentary adults. _Sleep_ 2019. doi: 10.1093/sleep/zsz177
 27. Chen B, Bernard JY, et al. Socio-demographic and maternal predictors of adherence to 24-hour movement guidelines in Singaporean children. _International Journal of Behavioral Nutrition and Physical Activity_. 2019. doi: 10.1186/s12966-019-0834-1
