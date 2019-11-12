@@ -37,6 +37,16 @@ activity - as determined by 18F-FDG uptake, in young, sedentary adults. _Sleep_ 
 31. Difrancesco S, Lamers F, et al. Sleep, circadian rhythm, and physical activity patterns in depressive and anxiety disorders: A 2‐week ambulatory assessment study. _Depression & Anxiety_, 2019. doi: 10.1002/da.22949
 32. Wang H, Lane JM, et al. Genome-wide association analysis of self-reported daytime sleepiness identifies 42 loci that suggest biological subtypes, _Nature Communications_ 2019. doi: 10.1038/s41467-019-11456-7
 33. Hausler N, Marques-Vidal P, et al. Does sleep predict next-day napping or does napping influence same-day nocturnal sleep? Results of a population-based ecological momentary assessment study. _Sleep Medicine_, 2019. doi: 10.1016/j.sleep.2019.04.014
+34. Bielemann RM, LaCroix AZ, et al. Objectively Measured Physical Activity Reduces the Risk of Mortality among Brazilian Older Adults. _J of the American Geriatrics Society_ 2019. doi: 10.1111/jgs.16180
+35. Wu J, Einerson B, et al. Association between sleep quality and physical activity in postpartum women. _Sleep Health_. 2019. doi: j.sleh.2019.07.008
+36. McLellen G, Arthur R, et al. Segmented sedentary time and physical activity patterns throughout the week from
+wrist-worn ActiGraph GT3X+ accelerometers among children 7–12 years old. _J of Sport and Health Science_ 2019. doi: 10.1016/j.jshs.2019.02.005
+37. Khan M, Bell R, et al. Effects of a School Based Intervention on Children’s Physical Activity and Healthy Eating: A Mixed-Methods Study. _Int J Environ Res_ 2019. doi: 10.3390/ijerph16224320
+38. Buchan D S, McLellan G, et al. The use of the intensity gradient and average acceleration metrics to explore associations with BMI z-score in children. _J of Sports Sciences_ 2019. doi: 10.1080/02640414.2019.1664536
+39. Watson A, Maher C, et al. Life on holidays: study protocol for a 3-year longitudinal study tracking changes in children’s fitness and fatness during the in-school versus summer holiday period. _BMC Public Health_ 2019. doi: 10.1186/s12889-019-7671-7
+40. Teras T, Rovio S, et al. Associations of accelerometer-based sleep duration and self-reported sleep difficulties with cognitive function in late mid-life: The Finnish Retirement and Aging Study. _Sleep Medicine_ 2019, doi:10.1016/j.sleep.2019.08.024
+41. Vasankari V, Halonen J, et al. Personalised eHealth intervention to increase physical activity and reduce sedentary behaviour in rehabilitation after cardiac operations: study protocol for the PACO randomised controlled trial (NCT03470246). _BMJ Open Sport & Exercise Medicine_ 2019. doi: 10.1136/bmjsem-2019-000539
+42. Mora-Gonzalez G, Migueles J, et al. Sedentarism, Physical Activity, Steps, and Neurotrophic Factors in Obese Children. _Med Sci in Sports and Exercise_ 2019. doi: 10.1249/MSS.0000000000002064
 
 ## 2018
 1. van de Langenberg D, Vlaanderen JJ, et al. Diet, Physical Activity, and Daylight Exposure Patterns in Night-Shift Workers and Day Workers. _Annals of Work Exposures and Health_, 2018. doi: 10.1093/annweh/wxy097
