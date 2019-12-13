@@ -55,7 +55,10 @@ wrist-worn ActiGraph GT3X+ accelerometers among children 7–12 years old. _J of
 48. Tillin T, Tuson C. et al. Yoga and Cardiovascular Health Trial (YACHT): a UK-based randomised mechanistic study of a yoga intervention plus usual care versus usual care alone following an acute coronary event. _BMJ Open_ 2019. doi: 10.1136/bmjopen-2019-030119
 49. Grimes L, Outtrim JG, et al. Accelerometery as a measure of modifiable physical activity in high-risk elderly preoperative patients: a prospective observational pilot study. _BMJ Open_ 2019. doi: 0.1136/bmjopen-2019-032346
 50. Dicks ND, Kotarsky CJ. et al. Contribution of Protein Intake and Concurrent Exercise to Skeletal Muscle Quality with Aging. _The Journal of Frailty & Aging_. 2019. doi: 10.14283/jfa.2019.40
-
+51. Wendt A, da Silva ICM, et al. Sleep parameters measured by accelerometry: descriptive analyses from the 22-year follow-up of the Pelotas 1993 Birth Cohort. _Sleep Medicine_ 2019. doi: 10.1016/j.sleep.2019.10.020
+52. Watson A, Maher C, et al. Life on holidays: study protocol for a 3-year longitudinal study tracking changes in children’s fitness and fatness during the in-school versus summer holiday period. _BMC Public Health_. 2019. doi: 10.1186/s12889-019-7671-7
+53. Teras T, Rovio S, et al. Associations of accelerometer-based sleep duration and self-reported sleep difficulties with cognitive function in late mid-life: The Finnish Retirement and Aging Study. _Sleep Medicine_ 2019. doi: 10.1016/j.sleep.2019.08.024
+54. Acosta FM, Sanchez-Delgao G, Sleep duration and quality are not associated with brown adipose tissue volume or activity—as determined by 18F-FDG uptake, in young, sedentary adults. _Sleep Research Society_ 2019. doi: 10.1093/sleep/zsz177
 
 ## 2018
 1. van de Langenberg D, Vlaanderen JJ, et al. Diet, Physical Activity, and Daylight Exposure Patterns in Night-Shift Workers and Day Workers. _Annals of Work Exposures and Health_, 2018. doi: 10.1093/annweh/wxy097
