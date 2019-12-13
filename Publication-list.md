@@ -47,6 +47,15 @@ wrist-worn ActiGraph GT3X+ accelerometers among children 7–12 years old. _J of
 40. Teras T, Rovio S, et al. Associations of accelerometer-based sleep duration and self-reported sleep difficulties with cognitive function in late mid-life: The Finnish Retirement and Aging Study. _Sleep Medicine_ 2019, doi:10.1016/j.sleep.2019.08.024
 41. Vasankari V, Halonen J, et al. Personalised eHealth intervention to increase physical activity and reduce sedentary behaviour in rehabilitation after cardiac operations: study protocol for the PACO randomised controlled trial (NCT03470246). _BMJ Open Sport & Exercise Medicine_ 2019. doi: 10.1136/bmjsem-2019-000539
 42. Mora-Gonzalez G, Migueles J, et al. Sedentarism, Physical Activity, Steps, and Neurotrophic Factors in Obese Children. _Med Sci in Sports and Exercise_ 2019. doi: 10.1249/MSS.0000000000002064
+43. Khan M, Bell R, et al. Effects of a School Based Intervention on Children’s Physical Activity and Healthy Eating: A Mixed-Methods Study. _Env Res and Public Health_ 2019. doi: 10.3390/ijerph16224320
+44. Diniz-Sousa F, Veras L, et al. Accelerometry calibration in people with class II-III obesity: Energy expenditure prediction and physical activity intensity identification. _Gait & Posture_ 2019. doi: 10.1016/j.gaitpost.2019.11.008
+45. Duncan MJ, Rowlands A, et al. Using accelerometry to classify physical activity intensity in older adults: What is the optimal wear-site? _European J of Sport Science_ 2019. doi: 10.1080/17461391.2019.1694078
+46. Owen, M, Kerner, C et al. The Feasibility of a Novel School Peer-Led Mentoring Model to Improve the Physical Activity Levels and Sedentary Time of Adolescent Girls: The Girls Peer Activity (G-PACT) Project. _Children_ 2019. doi: 10.3390/children5060067
+47. Migueles JH, Cadenas-Sanchez C, et al. Comparability of accelerometer signal aggregation metrics across placements and dominant wrist cut points for the assessment of physical activity in adults. _Scientific Reports_ 2019. doi: 10.1038/s41598-019-54267-y
+48. Tillin T, Tuson C. et al. Yoga and Cardiovascular Health Trial (YACHT): a UK-based randomised mechanistic study of a yoga intervention plus usual care versus usual care alone following an acute coronary event. _BMJ Open_ 2019. doi: 10.1136/bmjopen-2019-030119
+49. Grimes L, Outtrim JG, et al. Accelerometery as a measure of modifiable physical activity in high-risk elderly preoperative patients: a prospective observational pilot study. _BMJ Open_ 2019. doi: 0.1136/bmjopen-2019-032346
+50. Dicks ND, Kotarsky CJ. et al. Contribution of Protein Intake and Concurrent Exercise to Skeletal Muscle Quality with Aging. _The Journal of Frailty & Aging_. 2019. doi: 10.14283/jfa.2019.40
+
 
 ## 2018
 1. van de Langenberg D, Vlaanderen JJ, et al. Diet, Physical Activity, and Daylight Exposure Patterns in Night-Shift Workers and Day Workers. _Annals of Work Exposures and Health_, 2018. doi: 10.1093/annweh/wxy097
