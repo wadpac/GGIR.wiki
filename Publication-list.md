@@ -60,6 +60,7 @@ wrist-worn ActiGraph GT3X+ accelerometers among children 7–12 years old. _J of
 53. Teras T, Rovio S, et al. Associations of accelerometer-based sleep duration and self-reported sleep difficulties with cognitive function in late mid-life: The Finnish Retirement and Aging Study. _Sleep Medicine_ 2019. doi: 10.1016/j.sleep.2019.08.024
 54. Acosta FM, Sanchez-Delgao G, Sleep duration and quality are not associated with brown adipose tissue volume or activity—as determined by 18F-FDG uptake, in young, sedentary adults. _Sleep Research Society_ 2019. doi: 10.1093/sleep/zsz177
 55. Jones S, van Hees VT, et al. Genetic studies of accelerometer-based sleep measures yield new insights into human sleep behaviour. _Nature Communications_. 2019, doi: 10.1038/s41467-019-09576-1.
+56. Zhu G, Catt M, et al. Objective sleep assessment in >80,000 UK mid-life adults: Associations with sociodemographic characteristics, physical activity and caffeine. _PLoS ONE_. 2019. doi: 0.1371/journal.pone.0226220
 
 ## 2018
 1. van de Langenberg D, Vlaanderen JJ, et al. Diet, Physical Activity, and Daylight Exposure Patterns in Night-Shift Workers and Day Workers. _Annals of Work Exposures and Health_, 2018. doi: 10.1093/annweh/wxy097
