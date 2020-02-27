@@ -1,6 +1,6 @@
 # Peer-reviewed academic publications using GGIR:
 
-This is a non-exhaustive list, and mostly limited to publications for which we could check that GGIR was used. Occassionally we come across publications where authors do not cite the GGIR software when GGIR is used. Software citation is important for making the research reproducible and to give credit to the efforts that go into the development and maintainance of Open Source software.
+This is a non-exhaustive list, and mostly limited to publications for which we could check that GGIR was used. Occassionally we come across publications where authors do not cite the GGIR software when GGIR is used. Software citation is important for making the research reproducible and to give credit to the efforts that goes into the development and maintainance of Open Source software.
 
 
 ## 2020
