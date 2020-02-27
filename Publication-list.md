@@ -2,6 +2,17 @@
 
 This is a non-exhaustive list, and mostly limited to publications for which we could check that GGIR was used. Occassionally we come across publications where authors do not cite the GGIR software when GGIR is used. Software citation is important for making the research reproducible and to give credit to the efforts that go into the development and maintainance of Open Source software.
 
+
+## 2020
+1. Cadenas-Sanchez C. Migueles JH, et al. Fitness, physical activity and academic achievement in overweight/obese children. _Physical Activity, Health and Exercise_ 2020. doi: 10.1080/02640414.2020.1729516
+2. Jurado‐Fasol L, De-la-O A, et al. Exercise training improves sleep quality: A randomized controlled trial. _Eur J of Clin Investigation_ 2020. doi: 10.1111/eci.13202
+3. Chen B, Bernard JY et al. Associations between early-life screen viewing and 24 hour movement behaviours: findings from a longitudinal birth cohort study. _The Lancet Child & Adolescent Health_ 2020. doi: 10.1016/S2352-4642(19)30424-9
+4. Ding D, Mielke GI, et al. Prenatal and birth predictors of objectively measured physical activity and sedentary time in three population-based birth cohorts in Brazil. _Scientific Reports_ 2020. doi: 10.1038/s41598-019-57070-x
+5. Novak B, Holler P, et al. Do we have to reduce the recall period? Validity of a daily physical activity questionnaire (PAQ24) in young active adults. _BMC Public Health_ 2020. doi: 10.1186/s12889-020-8165-3
+6. Hamer M, Patalay P, et al. Change in device-measured physical activity assessed in childhood and adolescence in relation to depressive symptoms: a general population-based cohort study. _J of Epi & Community Health_. 2020. doi: 10.1136/jech-2019-213399
+7. Cadenas-Sanchez C., Esteban-Cornejo I, et al. Twenty four‐hour activity cycle in older adults using wrist‐worn accelerometers: The seniors‐ENRICA‐2 study. _SJMSS_. 2020. doi: 10.1111/sms.13612
+8. Troxel WM, Haas A, et al. Broken Windows, Broken Zzs: Poor Housing and Neighborhood Conditions Are Associated with Objective Measures of Sleep Health. _Journal of Urban Health_ 2020. doi: 10.1007/s11524-019-00418-5
+
 ## 2019
 1. Euler R, Yakes Jimenez E, et al. Rural–Urban Differences in Baseline Dietary Intake and Physical Activity Levels of Adolescents. _Preventing Chronic Disease_, 2019. doi: 10.5888/pcd16.180200
 2. Bradley AJ, Anderson KN, et al. The association between sleep and cognitive abnormalities in bipolar disorder. _Psychological Medicine_, 2019. doi: 10.1017/S0033291718004038
@@ -61,6 +72,11 @@ wrist-worn ActiGraph GT3X+ accelerometers among children 7–12 years old. _J of
 54. Acosta FM, Sanchez-Delgao G, Sleep duration and quality are not associated with brown adipose tissue volume or activity—as determined by 18F-FDG uptake, in young, sedentary adults. _Sleep Research Society_ 2019. doi: 10.1093/sleep/zsz177
 55. Jones S, van Hees VT, et al. Genetic studies of accelerometer-based sleep measures yield new insights into human sleep behaviour. _Nature Communications_. 2019, doi: 10.1038/s41467-019-09576-1.
 56. Zhu G, Catt M, et al. Objective sleep assessment in >80,000 UK mid-life adults: Associations with sociodemographic characteristics, physical activity and caffeine. _PLoS ONE_. 2019. doi: 0.1371/journal.pone.0226220
+57. Zhu G, Catt M, et al. Objective sleep assessment in >80,000 UK mid-life adults: Associations with sociodemographic characteristics, physical activity and caffeine. _PLoSONE_ 2019. doi: 10.1371/journal.pone.0226220
+58. Galmes-Panades AM, Varela-Mato V, et al. Isotemporal substitution of inactive time with physical activity and time in bed: cross-sectional associations with cardiometabolic health in the PREDIMED-Plus study. _IJBNPA_ 2019. doi: 10.1186/s12966-019-0892-4
+59. Watson A, Maher C, et al. Life on holidays: study protocol for a 3-year longitudinal study tracking changes in children’s fitness and fatness during the in-school versus summer holiday period. _BMC Public Health_. 2019 doi: 10.1186/s12889-019-7671-7
+60. Alley S, van Uffelen JGZ, et al. Efficacy of a computer-tailored web-based physical activity intervention using Fitbits for older adults: a randomised controlled trial protocol. _BMJ Open_. 2019. doi: 10.1136/bmjopen-2019-033305
+61. Ricardo LIC, da Silva IC, et al. Objectively measured physical activity in one-year-old children from a Brazilian cohort: levels, patterns and determinants. _IJBNPA_ 2019. doi: 10.1186/s12966-019-0895-1
 
 ## 2018
 1. van de Langenberg D, Vlaanderen JJ, et al. Diet, Physical Activity, and Daylight Exposure Patterns in Night-Shift Workers and Day Workers. _Annals of Work Exposures and Health_, 2018. doi: 10.1093/annweh/wxy097
@@ -165,7 +181,7 @@ primary biliary cirrhosis): a randomised controlled trial. _Efficacy Mech Eval_ 
 2. Sabia, S. et al. Association Between Questionnaire- and Accelerometer-Assessed Physical Activity: The Role of Sociodemographic Factors. _Am. J. Epidemiol_. 2014. doi:10.1093/aje/kwt330
 
 
-# Academic publications contributing to the development and evaluation of GGIR:
+# Academic publications contributing to the development and/or evaluation of algorithms included in GGIR:
 
 1. van Hees et al. Estimation of daily energy expenditure in pregnant and non-pregnant women using a wrist-worn tri-axial accelerometer. _2011_ ;6(7):e22922. doi: 10.1371/journal.pone.0022922.
 2. van Hees et al. Separating movement and gravity components in an acceleration signal and implications for the assessment of human daily physical activity. _PLoS One_. 2013 Apr 23;8(4):e61691. doi: 10.1371/journal.pone.0061691.
@@ -177,6 +193,8 @@ primary biliary cirrhosis): a randomised controlled trial. _Efficacy Mech Eval_ 
 8. Rowlands, A.V. et al (2016). Moving forward with backwards compatibility: Translating wrist accelerometer data. _Medicine and Science in Sport and Exercise_ doi: 10.1249/MSS.0000000000001015
 9. van Hees VT, Sabia S, et al. Estimating sleep parameters using an accelerometer without sleep diary. _Scientific Reports_ 2018. doi: 10.1038/s41598-018-31266-z.
 10. van Kuppevelt D, Heywood J, et al. Segmenting accelerometer data from daily life with unsupervised machine learning. _PLoSONE_, 2019. doi: 10.1371/journal.pone.0208692
+11. Ahmadi MN, Nathan N, et al. Non-wear or sleep? Evaluation of five non-wear detection algorithms for raw accelerometer data. _J of Sports Science_. 2020. doi: 10.1080/02640414.2019.1703301
+
 
 # Papers that used a partial replication of GGIR in a different programming language:
 1. Doherty A et al. Large Scale Population Assessment of Physical Activity Using Wrist Worn Accelerometers: The UK Biobank Study. _PLoSONE_. 2017 Feb 1;12(2):e0169649. doi: 10.1371/journal.pone.0169649
