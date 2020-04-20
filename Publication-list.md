@@ -161,6 +161,7 @@ primary biliary cirrhosis): a randomised controlled trial. _Efficacy Mech Eval_ 
 22. Knuth AG et al. Objectively-measured physical activity in children is influenced by social indicators rather than biological lifecourse factors: Evidence from a Brazilian cohort. _Prev Med_. 2017 April. 97:40-40 doi: 10.1016/j.ypmed.2016.12.051.
 23. Afshar et al. Changes in physical activity after bariatric surgery: using objective and self-reported measures. _Surg Obes Relat Dis_. 2017 March. doi: 10.1016/j.soard.2016.09.012.
 24. Rowlands A V, Mirkes EM, et al. (2017). Accelerometer-assessed Physical Activity in Epidemiology: Are Monitors Equivalent? _Medicine and Science in Sport and Exercise_ doi: 10.1249/MSS.0000000000001435.
+25. Ellis K, Kerr J, et al. Hip and Wrist Accelerometer Algorithms for Free-Living Behavior Classification. _Medicine and Science in Sport and Exercise_ (2017) doi: 10.1249/MSS.0000000000000840.
 
 ## 2016
 1. Duncan MJ et al. Balanced: a randomised trial examining the efficacy of two self-monitoring methods for an app-basedmulti-behaviour intervention to improve physical activity, sitting and sleep in adults. _BMC Public Health_. 2016 Jul 30;16:670. doi: 10.1186/s12889–016–3256-x.
