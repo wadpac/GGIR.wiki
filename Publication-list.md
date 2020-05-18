@@ -12,6 +12,15 @@ This is a non-exhaustive list, and mostly limited to publications for which we c
 6. Hamer M, Patalay P, et al. Change in device-measured physical activity assessed in childhood and adolescence in relation to depressive symptoms: a general population-based cohort study. _J of Epi & Community Health_. 2020. doi: 10.1136/jech-2019-213399
 7. Cadenas-Sanchez C., Esteban-Cornejo I, et al. Twenty four‐hour activity cycle in older adults using wrist‐worn accelerometers: The seniors‐ENRICA‐2 study. _SJMSS_. 2020. doi: 10.1111/sms.13612
 8. Troxel WM, Haas A, et al. Broken Windows, Broken Zzs: Poor Housing and Neighborhood Conditions Are Associated with Objective Measures of Sleep Health. _Journal of Urban Health_ 2020. doi: 10.1007/s11524-019-00418-5
+9. Amaro‐Gahete FJ, Acosta FM, et al. Association of sedentary and physical activity time with maximal fat oxidation during exercise in sedentary adults, _Scan J of Med Science in Sports_ 2020 doi: 10.1111/sms.13696
+10. Amaro‐Gahete FJ, Jurado-Fasoli L, et al. Association of Basal Metabolic Rate and Nutrients Oxidation with Cardiometabolic Risk Factors and Insulin Sensitivity in Sedentary Middle-Aged Adults. _Nutriens_ 2020, doi: 10.3390/nu12041186
+11. Migueles JH, Cadenas-Sanchez C, et al. Associations of Objectively-Assessed Physical Activity and Sedentary Time with Hippocampal Gray Matter Volume in Children with Overweight/Obesity. _Clinical Medicine_ 2020. doi: 10.3390/jcm9041080
+12. Mora-Gonzalez J, Esteban-Cornejo I, et al. Fitness, physical activity, sedentary time, inhibitory control, and neuroelectric activity in children with overweight or obesity: The ActiveBrains project. _Psychophysiology_ 2020. doi: 10.1111/psyp.13579.
+13. Garcia-Hermoso A, Hormazabal-Auayo I, et al. Exercise program and blood pressure in children: The moderating role of sedentary time. _J of Science and Med in Sport_. 2020. doi: 10.1016/j.jsams.2020.02.012
+14. Matricciani L, Paquet C, et al. Sleep profiles of Australian children aged 11-12 years and their parents: sociodemographic characteristics and lifestyle correlates. _Sleep Medicine_. 2020. doi: 10.1016/j.sleep.2020.04.017
+15. Migueles JH, Cadenas-Sanchez C, et al. Step-Based Metrics and Overall Physical Activity in Children With Overweight or Obesity: Cross-Sectional Study. _JMIR mHealth uHealth_ 2020. doi: 10.2196/14841
+
+
 
 ## 2019
 1. Euler R, Yakes Jimenez E, et al. Rural–Urban Differences in Baseline Dietary Intake and Physical Activity Levels of Adolescents. _Preventing Chronic Disease_, 2019. doi: 10.5888/pcd16.180200
