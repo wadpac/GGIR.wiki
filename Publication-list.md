@@ -19,7 +19,7 @@ This is a non-exhaustive list, and mostly limited to publications for which we c
 13. Garcia-Hermoso A, Hormazabal-Auayo I, et al. Exercise program and blood pressure in children: The moderating role of sedentary time. _J of Science and Med in Sport_. 2020. doi: 10.1016/j.jsams.2020.02.012
 14. Matricciani L, Paquet C, et al. Sleep profiles of Australian children aged 11-12 years and their parents: sociodemographic characteristics and lifestyle correlates. _Sleep Medicine_. 2020. doi: 10.1016/j.sleep.2020.04.017
 15. Migueles JH, Cadenas-Sanchez C, et al. Step-Based Metrics and Overall Physical Activity in Children With Overweight or Obesity: Cross-Sectional Study. _JMIR mHealth uHealth_ 2020. doi: 10.2196/14841
-
+16. Landon-Cardinal O, Bachasson D, et al. Relationship between change in physical activity and in clinical status in patients with idiopathic inflammatory myopathy: a prospective cohort study. _Seminars in Arthritis and Rheumatism_ 2020. doi: 10.1016/j.semarthrit.2020.06.014 
 
 
 ## 2019
