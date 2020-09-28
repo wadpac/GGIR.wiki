@@ -31,7 +31,7 @@ This is a non-exhaustive list, and mostly limited to publications for which we c
 25. Halonen J, et al. Cross-sectional associations of neighbourhood socioeconomic disadvantage and greenness with accelerometer-measured leisure-time physical activity in a cohort of ageing workers. _BMJ Open_ 2020. doi: 10.1136/bmjopen-2020-038673
 26. Stone JE, et al. Accuracy of the GENEActiv Device for Measuring Light Exposure in Sleep and Circadian Research. _Clocks & Sleep_ 2020. doi: 10.3390/clockssleep2020012
 27. Crotti et al. Development of raw acceleration cut-points for wrist and hip accelerometers to assess sedentary behaviour and physical activity in 5–7-year-old children. _Journal of Sports Science_ 2020. doi: 10.1080/02640414.2020.1740469
-28 .Hurter et al. A Novel Mixed Methods Approach to Assess Children’s Sedentary Behaviors. _JMPB_ 2020. doi: 10.1123/jmpb.2019-0040
+28. Hurter et al. A Novel Mixed Methods Approach to Assess Children’s Sedentary Behaviors. _JMPB_ 2020. doi: 10.1123/jmpb.2019-0040
 29. McGowan et al. Actigraphic patterns, impulsivity and mood instability in bipolar disorder, borderline personality disorder and healthy controls. _Acta Psychiatrica Scan_ 2020. doi:  10.1111/acps.13148
 30. Bortone et al. Activity Energy Expenditure Predicts Clinical Average Levels of Physical Activity in Older Population: Results from Salus in Apulia Study. _Sensors_. 2020. doi: 10.3390/s20164585
 31. Rowlands AV et al. Enhancing the value of accelerometer-assessed physical activity: meaningful visual comparisons of data-driven translational accelerometer metrics. _Sports Medicine_ 2020. doi: 10.1186/s40798-019-0225-9
