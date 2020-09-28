@@ -20,7 +20,21 @@ This is a non-exhaustive list, and mostly limited to publications for which we c
 14. Matricciani L, Paquet C, et al. Sleep profiles of Australian children aged 11-12 years and their parents: sociodemographic characteristics and lifestyle correlates. _Sleep Medicine_. 2020. doi: 10.1016/j.sleep.2020.04.017
 15. Migueles JH, Cadenas-Sanchez C, et al. Step-Based Metrics and Overall Physical Activity in Children With Overweight or Obesity: Cross-Sectional Study. _JMIR mHealth uHealth_ 2020. doi: 10.2196/14841
 16. Landon-Cardinal O, Bachasson D, et al. Relationship between change in physical activity and in clinical status in patients with idiopathic inflammatory myopathy: a prospective cohort study. _Seminars in Arthritis and Rheumatism_ 2020. doi: 10.1016/j.semarthrit.2020.06.014 
-
+17. Mickute M, et al. Device‐measured physical activity and its association with physical function in adults with type 2 diabetes mellitus. _Diabetic Medicine_ 2020. doi: 10.1111/dme.14393
+18. Dawkins NP, et al. Comparing 24 h physical activity profiles: Office workers, women with a history of gestational diabetes and people with chronic disease condition(s) _Journal of Sports Sciences_ 2020, doi: 10.1080/02640414.2020.1812202
+19. Gaba A, et al. How do short sleepers use extra waking hours? A compositional analysis of 24-h time-use patterns among children and adolescents. _International Journal of Behavioral Nutrition and Physical Activity_ 2020, doi: 10.1186/s12966-020-01004-8
+20. Migueles JH, et al. Associations of sleep with gray matter volume and their implications for academic achievement, executive function and intelligence in children with overweight/obesity. _Ped Obesity_ 2020. doi: 10.1111/ijpo.12707
+21. Jakubec L et al. Is adherence to the 24-hour movement guidelines associated with a reduced risk of adiposity among children and adolescents? _BMC Public Health_ 2020. doi: 10.1186/s12889-020-09213-3
+22. Henson et al. Physical behaviors and chronotype in people with type 2 diabetes. _BMJ Open Diabetes Research & Care_ 2020. doi: 10.1136/bmjdrc-2020-001375
+23. Taylor et al. Effect of High‐Intensity Interval Training on Visceral and Liver Fat in Cardiac Rehabilitation: A Randomized Controlled Trial. _Obesity_ 2020. doi: 10.1002/oby.22833
+24. Rowlands AV, et al. Physical activity for bone health: How much and/or how hard? _MSSE_ 2020. doi: 10.1249/MSS.0000000000002380
+25. Halonen J, et al. Cross-sectional associations of neighbourhood socioeconomic disadvantage and greenness with accelerometer-measured leisure-time physical activity in a cohort of ageing workers. _BMJ Open_ 2020. doi: 10.1136/bmjopen-2020-038673
+26. Stone JE, et al. Accuracy of the GENEActiv Device for Measuring Light Exposure in Sleep and Circadian Research. _Clocks & Sleep_ 2020. doi: 10.3390/clockssleep2020012
+27. Crotti et al. Development of raw acceleration cut-points for wrist and hip accelerometers to assess sedentary behaviour and physical activity in 5–7-year-old children. _Journal of Sports Science_ 2020. doi: 10.1080/02640414.2020.1740469
+28 .Hurter et al. A Novel Mixed Methods Approach to Assess Children’s Sedentary Behaviors. _JMPB_ 2020. doi: 10.1123/jmpb.2019-0040
+29. McGowan et al. Actigraphic patterns, impulsivity and mood instability in bipolar disorder, borderline personality disorder and healthy controls. _Acta Psychiatrica Scan_ 2020. doi:  10.1111/acps.13148
+30. Bortone et al. Activity Energy Expenditure Predicts Clinical Average Levels of Physical Activity in Older Population: Results from Salus in Apulia Study. _Sensors_. 2020. doi: 10.3390/s20164585
+31. Rowlands AV et al. Enhancing the value of accelerometer-assessed physical activity: meaningful visual comparisons of data-driven translational accelerometer metrics. _Sports Medicine_ 2020. doi: 10.1186/s40798-019-0225-9
 
 ## 2019
 1. Euler R, Yakes Jimenez E, et al. Rural–Urban Differences in Baseline Dietary Intake and Physical Activity Levels of Adolescents. _Preventing Chronic Disease_, 2019. doi: 10.5888/pcd16.180200
