@@ -92,10 +92,9 @@ wrist-worn ActiGraph GT3X+ accelerometers among children 7–12 years old. _J of
 51. Teras T, Rovio S, et al. Associations of accelerometer-based sleep duration and self-reported sleep difficulties with cognitive function in late mid-life: The Finnish Retirement and Aging Study. _Sleep Medicine_ 2019. doi: 10.1016/j.sleep.2019.08.024
 52. Jones S, van Hees VT, et al. Genetic studies of accelerometer-based sleep measures yield new insights into human sleep behaviour. _Nature Communications_. 2019, doi: 10.1038/s41467-019-09576-1.
 53. Zhu G, Catt M, et al. Objective sleep assessment in >80,000 UK mid-life adults: Associations with sociodemographic characteristics, physical activity and caffeine. _PLoS ONE_. 2019. doi: 0.1371/journal.pone.0226220
-54. Zhu G, Catt M, et al. Objective sleep assessment in >80,000 UK mid-life adults: Associations with sociodemographic characteristics, physical activity and caffeine. _PLoSONE_ 2019. doi: 10.1371/journal.pone.0226220
-55. Galmes-Panades AM, Varela-Mato V, et al. Isotemporal substitution of inactive time with physical activity and time in bed: cross-sectional associations with cardiometabolic health in the PREDIMED-Plus study. _IJBNPA_ 2019. doi: 10.1186/s12966-019-0892-4
-56. Alley S, van Uffelen JGZ, et al. Efficacy of a computer-tailored web-based physical activity intervention using Fitbits for older adults: a randomised controlled trial protocol. _BMJ Open_. 2019. doi: 10.1136/bmjopen-2019-033305
-57. Ricardo LIC, da Silva IC, et al. Objectively measured physical activity in one-year-old children from a Brazilian cohort: levels, patterns and determinants. _IJBNPA_ 2019. doi: 10.1186/s12966-019-0895-1
+54. Galmes-Panades AM, Varela-Mato V, et al. Isotemporal substitution of inactive time with physical activity and time in bed: cross-sectional associations with cardiometabolic health in the PREDIMED-Plus study. _IJBNPA_ 2019. doi: 10.1186/s12966-019-0892-4
+55. Alley S, van Uffelen JGZ, et al. Efficacy of a computer-tailored web-based physical activity intervention using Fitbits for older adults: a randomised controlled trial protocol. _BMJ Open_. 2019. doi: 10.1136/bmjopen-2019-033305
+56. Ricardo LIC, da Silva IC, et al. Objectively measured physical activity in one-year-old children from a Brazilian cohort: levels, patterns and determinants. _IJBNPA_ 2019. doi: 10.1186/s12966-019-0895-1
 
 ## 2018
 1. van de Langenberg D, Vlaanderen JJ, et al. Diet, Physical Activity, and Daylight Exposure Patterns in Night-Shift Workers and Day Workers. _Annals of Work Exposures and Health_, 2018. doi: 10.1093/annweh/wxy097
