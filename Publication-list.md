@@ -57,12 +57,11 @@ This is a non-exhaustive list, and mostly limited to publications for which we c
 52. Llamocca, P., López, V., Santos, M. and Čukić, M., 2021. Personalized Characterization of Emotional States in Patients with Bipolar Disorder. Mathematics, 9(11), p.1174.
 53. Gilson, N.D., Papinczak, Z.E., Mielke, G.I., Haslam, C., Fooken, J., McKenna, J. and Brown, W.J., 2021. Effects of the Active Choices Program on Self-Managed Physical Activity and Social Connectedness in Australian Defence Force Veterans: Protocol for a Cluster-Randomized Trial. JMIR research protocols, 10(2), p.e21911.
 54. Pollard, B., Engelen, L., Held, F. and de Dear, R., 2021. Movement at work: A comparison of real time location system, accelerometer and observational data from an office work environment. Applied Ergonomics, 92, p.103341.
-55. 
-
-2020 (to add)
-Harper, L., Hewitt, C.A., Litchfield, I., Morgan, M.D., Chanouzas, D., Caulfield, H.K., Coughlan, L., Dean, C., Fletcher, K., Cramp, F. and Greenfield, S., 2020. Management of fatigue with physical activity and behavioural change support in vasculitis: a feasibility study. Rheumatology.
-Wilkinson, T.J., Palmer, J., Gore, E.F. and Smith, A.C., 2020. The validity of the ‘General Practice Physical Activity Questionnaire’against accelerometery in patients with chronic kidney disease. Physiotherapy Theory and Practice, pp.1-10.
-
+55. del Pozo Cruz, B., Hartwig, T.B., Sanders, T., Noetel, M., Parker, P., Antczak, D., Lee, J., Lubans, D.R., Bauman, A., Cerin, E. and Lonsdale, C., 2021. The effects of the Australian bushfires on physical activity in children. Environment International, 146, p.106214.
+56. Ratcliffe, A.M., Zhai, B., Guan, Y., Jackson, D.G., South West Anaesthesia Research Matrix (SWARM), Sneyd, J.R., Minto, G., Howell, S., Miller, F., Retief, J.L. and Webster, D.A., 2021. Patient‐centred measurement of recovery from day‐case surgery using wrist worn accelerometers: a pilot and feasibility study. Anaesthesia, 76(6), pp.785-797.
+57. Antczak, D., Sanders, T., del Pozo Cruz, B., Parker, P. and Lonsdale, C., 2021. Day-to-day and longer-term longitudinal associations between physical activity, sedentary behavior, and sleep in children. Sleep, 44(4), p.zsaa219.
+58. Mickute, M., Henson, J., Rowlands, A.V., Sargeant, J.A., Webb, D., Hall, A.P., Edwardson, C.L., Baldry, E.L., Brady, E.M., Khunti, K. and Davies, M.J., 2021. Device‐measured physical activity and its association with physical function in adults with type 2 diabetes mellitus. Diabetic Medicine, 38(6), p.e14393.
+59. Dawkins, N.P., Yates, T., Edwardson, C.L., Maylor, B., Davies, M.J., Dunstan, D., Highton, P.J., Herring, L.Y., Khunti, K. and Rowlands, A.V., 2021. Comparing 24 h physical activity profiles: Office workers, women with a history of gestational diabetes and people with chronic disease condition (s). Journal of Sports Sciences, 39(2), pp.219-226.
 
 ## 2020
 1. Cadenas-Sanchez C. Migueles JH, et al. Fitness, physical activity and academic achievement in overweight/obese children. _Physical Activity, Health and Exercise_ 2020. doi: 10.1080/02640414.2020.1729516
@@ -96,6 +95,13 @@ Wilkinson, T.J., Palmer, J., Gore, E.F. and Smith, A.C., 2020. The validity of t
 29. McGowan et al. Actigraphic patterns, impulsivity and mood instability in bipolar disorder, borderline personality disorder and healthy controls. _Acta Psychiatrica Scan_ 2020. doi:  10.1111/acps.13148
 30. Bortone et al. Activity Energy Expenditure Predicts Clinical Average Levels of Physical Activity in Older Population: Results from Salus in Apulia Study. _Sensors_. 2020. doi: 10.3390/s20164585
 31. Rowlands AV et al. Enhancing the value of accelerometer-assessed physical activity: meaningful visual comparisons of data-driven translational accelerometer metrics. _Sports Medicine_ 2020. doi: 10.1186/s40798-019-0225-9
+32. Harper, L., Hewitt, C.A., Litchfield, I., Morgan, M.D., Chanouzas, D., Caulfield, H.K., Coughlan, L., Dean, C., Fletcher, K., Cramp, F. and Greenfield, S., 2020. Management of fatigue with physical activity and behavioural change support in vasculitis: a feasibility study. Rheumatology.
+33. Wilkinson, T.J., Palmer, J., Gore, E.F. and Smith, A.C., 2020. The validity of the ‘General Practice Physical Activity Questionnaire’against accelerometery in patients with chronic kidney disease. Physiotherapy Theory and Practice, pp.1-10.
+34. Kuzik, N.O.C., 2020. Examining Movement Behaviours in Preschool-Aged Children: Novel Measurement and Data Analysis Techniques.
+35. Rastogi, T., Backes, A., Schmitz, S., Fagherazzi, G., van Hees, V. and Malisoux, L., 2020. Advanced analytical methods to assess physical activity behaviour using accelerometer raw time series data: a protocol for a scoping review. Systematic reviews, 9(1), pp.1-8.
+36. LaMunion, S.R., Crouter, S.E., Broskey, N.T., Altazan, A.D. and Redman, L.M., 2020. Discrimination of wear and non-wear in infants using data from hip-and ankle-worn devices. Plos one, 15(11), p.e0240604.
+37. Donnelly, S., Buchan, D.S., McLellan, G. and Arthur, R., 2020. Relationship between parent and child physical activity using novel acceleration metrics. Research Quarterly for Exercise and Sport, pp.1-9.
+38. Fairclough, S.J., Tyler, R., Dainty, J.R., Dumuid, D., Richardson, C., Shepstone, L. and Atkin, A.J., 2021. Cross-sectional associations between 24-hour activity behaviours and mental health indicators in children and adolescents: A compositional data analysis. Journal of Sports Sciences, pp.1-13.
 
 ## 2019
 1. Euler R, Yakes Jimenez E, et al. Rural–Urban Differences in Baseline Dietary Intake and Physical Activity Levels of Adolescents. _Preventing Chronic Disease_, 2019. doi: 10.5888/pcd16.180200
