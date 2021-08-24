@@ -2,6 +2,9 @@
 
 This is a non-exhaustive list, and mostly limited to publications for which we could check that GGIR was used. Occassionally we come across publications where authors do not cite the GGIR software when GGIR is used. Software citation is important for making the research reproducible and to give credit to the efforts that goes into the development and maintainance of Open Source software.
 
+Please cite the following paper in your work if using GGIR:
+Migueles, J.H., Rowlands, A.V., Huber, F., Sabia, S. and van Hees, V.T., 2019. GGIR: a research community–driven open source R package for generating physical activity and sleep outcomes from multi-day raw accelerometer data. Journal for the Measurement of Physical Behaviour, 2(3), pp.188-196.
+
 ## 2021
 1. McDonough, D.J., Helgeson, M.A., Liu, W. and Gao, Z., 2021. Effects of a remote, YouTube-delivered exercise intervention on young adults’ physical activity, sedentary behavior, and sleep during the COVID-19 pandemic: Randomized controlled trial. Journal of Sport and Health Science.
 2. Sherry, A.P., Clemes, S.A., Chen, Y.L., Edwardson, C., Gray, L.J., Guest, A., King, J., Rowlands, A.V., Ruettger, K., Sayyah, M. and Varela-Mato, V., 2021. Sleep duration and sleep efficiency in UK long-distance heavy goods vehicle drivers. Occupational and Environmental Medicine.
