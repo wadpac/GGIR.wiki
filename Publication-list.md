@@ -2,6 +2,13 @@
 
 This is a non-exhaustive list, and mostly limited to publications for which we could check that GGIR was used. Occassionally we come across publications where authors do not cite the GGIR software when GGIR is used. Software citation is important for making the research reproducible and to give credit to the efforts that goes into the development and maintainance of Open Source software.
 
+## 2021
+1. McDonough, D.J., Helgeson, M.A., Liu, W. and Gao, Z., 2021. Effects of a remote, YouTube-delivered exercise intervention on young adults’ physical activity, sedentary behavior, and sleep during the COVID-19 pandemic: Randomized controlled trial. Journal of Sport and Health Science.
+2. Sherry, A.P., Clemes, S.A., Chen, Y.L., Edwardson, C., Gray, L.J., Guest, A., King, J., Rowlands, A.V., Ruettger, K., Sayyah, M. and Varela-Mato, V., 2021. Sleep duration and sleep efficiency in UK long-distance heavy goods vehicle drivers. Occupational and Environmental Medicine.
+3. Stone, J.E., Phillips, A.J., Chachos, E., Hand, A.J., Lu, S., Carskadon, M.A., Klerman, E.B., Lockley, S.W., Wiley, J.F., Bei, B. and Rajaratnam, S.M., 2021. In‐person vs. home schooling during the COVID‐19 pandemic: Differences in sleep, circadian timing, and mood in early adolescence. Journal of Pineal Research, p.e12757.
+4. Yerramalla, M.S., McGregor, D.E., van Hees, V.T., Fayosse, A., Dugravot, A., Tabak, A.G., Chen, M., Chastin, S.F. and Sabia, S., 2021. Association of daily composition of physical activity and sedentary behaviour with incidence of cardiovascular disease in older adults. International Journal of Behavioral Nutrition and Physical Activity, 18(1), pp.1-13.
+5. Williams, R.A., 2021. Effect of physical activity and fitness on risk factors for cardiometabolic disease and cognitive function in adolescents (Doctoral dissertation, Nottingham Trent University).
+
 
 ## 2020
 1. Cadenas-Sanchez C. Migueles JH, et al. Fitness, physical activity and academic achievement in overweight/obese children. _Physical Activity, Health and Exercise_ 2020. doi: 10.1080/02640414.2020.1729516
