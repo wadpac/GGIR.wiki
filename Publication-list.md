@@ -5,7 +5,7 @@ This is a non-exhaustive list, and mostly limited to publications for which we c
 Please cite the following paper in your work if using GGIR:
 * Migueles, J.H., Rowlands, A.V., Huber, F., Sabia, S. and van Hees, V.T., 2019. GGIR: a research community–driven open source R package for generating physical activity and sleep outcomes from multi-day raw accelerometer data. Journal for the Measurement of Physical Behaviour, 2(3), pp.188-196.
 
-## Disclaimer: This overview is currently not actively maintained, and editing access has been blocked. Publications from 2021 onward have been removed due to too many inaccuracies such as publications not actually using GGIR and incomplete information such as missing doi numbers. If you want to contribute to updating this list please contact v.vanhees@accelting.com.
+## Disclaimer: This overview is currently not actively maintained, and editing access has been blocked for public. Publications from 2021 onward have been removed due to too many inaccuracies such as publications not actually using GGIR and incomplete information such as missing doi numbers. If you want to contribute to updating this list please contact v.vanhees@accelting.com.
 
 ## 2020
 1. Cadenas-Sanchez C. Migueles JH, et al. Fitness, physical activity and academic achievement in overweight/obese children. _Physical Activity, Health and Exercise_ 2020. doi: 10.1080/02640414.2020.1729516
