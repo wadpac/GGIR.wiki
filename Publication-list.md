@@ -1,14 +1,11 @@
+This is a non-exhaustive list of peer-reviewed academic publications that used GGIR. The list is limited to publications for which we could check that GGIR was used.
 
-# Peer-reviewed academic publications using GGIR:
-
-This is a non-exhaustive list, and mostly limited to publications for which we could check that GGIR was used. Occasionally we come across publications where authors do not cite the GGIR software while we know from personal correspondence that GGIR was used. Research software citation is important for making the research reproducible and to give credit to the efforts that goes into the development and maintenance of Open Source software.
-
-Please cite the following paper in your work if using GGIR:
+Occasionally we come across publications where authors do not cite the GGIR software while we know from personal correspondence that GGIR was used. Research software citation is important for making the research reproducible and to give credit to the efforts that goes into the development and maintenance of Open Source software. Please cite the following paper in your work if using GGIR:
 * Migueles, J.H., Rowlands, A.V., Huber, F., Sabia, S. and van Hees, V.T., 2019. GGIR: a research community–driven open source R package for generating physical activity and sleep outcomes from multi-day raw accelerometer data. Journal for the Measurement of Physical Behaviour, 2(3), pp.188-196.
 
 If you think a publication is missing from the list, please let me know: https://www.accelting.com/contact/
 
-### Non-methodological research publications
+### 1. Non-methodological research publications
 
 1. Acosta et al. Association of objectively measured physical activity with brown adipose tissue volume and activity in young adults. (2018) doi: https://doi.org/10.1210/jc.2018-01312
 2. Acosta et al. Sleep duration and quality are not associated with brown adipose tissue volume or activity - as determined by 18F-FDG uptake, in young, sedentary adults (2019) doi: https://doi.org/10.1093/sleep/zsz177
@@ -211,7 +208,7 @@ adolescents (2020) doi: https://doi.org//10.1186/s12966-020-01004-8
 193. Zamora et al. Sleep Difficulties among Mexican Adolescents: Subjective and Objective Assessments of Sleep (2021) doi: https://doi.org/10.1080/15402002.2021.1916497
 194. Zhu et al. Objective sleep assessment in >80,000 UK mid-life adults: Associations with sociodemographic characteristics, physical activity and caffeine.  (2019) doi: https://doi.org/0.1371/journal.pone.0226220
 
-### Non-methodological protocol publications
+### 2. Non-methodological protocol publications
 
 1. Alley et al. Efficacy of a computer-tailored web-based physical activity intervention using Fitbits for older adults: a randomised controlled trial protocol.  (2019) doi: https://doi.org/10.1136/bmjopen-2019-033305
 2. Chapman et al. Protocol for a randomised controlled trial of interventions to promote adoption and maintenance of physical activity in adults with mental illness. (2018) doi: https://doi.org/10.1136/bmjopen-2018-023460
@@ -230,7 +227,7 @@ adolescents (2020) doi: https://doi.org//10.1186/s12966-020-01004-8
 15. Watson et al. Life on holidays: study protocol for a 3-year longitudinal study tracking changes in children’s fitness and fatness during the in-school versus summer holiday period. (2019) doi: https://doi.org/10.1186/s12889-019-7671-7
 
 
-### Methodological research publications
+### 3. Methodological research publications
 
 1. Bakrania  et al. Intensity Thresholds on Raw Acceleration Data: Euclidean Norm Minus One (ENMO) and Mean Amplitude Deviation (MAD) Approaches (2016) doi: https://doi.org/10.1371/journal.pone.0164045
 2. Bammann et al. Generation and validation of ActiGraph GT3X+ accelerometer cut-points for assessing physical activity intensity in older adults. The OUTDOOR ACTIVE validation study. (2021) doi: https://doi.org/10.1371/journal.pone.0252615
@@ -251,7 +248,7 @@ adolescents (2020) doi: https://doi.org//10.1186/s12966-020-01004-8
 17. Sundararajan et al. Sleep classification from wrist-worn accelerometer data using random forests (2021) doi: https://doi.org/10.1038/s41598-020-79217-x
 18. Suorsa et al. Comparison of Sedentary Time Between Thigh-Worn and Wrist-Worn Accelerometers (2020) doi: https://doi.org/10.1123/jmpb.2019-0052
 
-### Other methodological publications that relate to the design and use of GGIR
+### 4. Other methodological publications that relate to the design and use of GGIR
 
 1. van Hees et al. Estimation of daily energy expenditure in pregnant and non-pregnant women using a wrist-worn tri-axial accelerometer. _2011_ ;6(7):e22922. doi: https://doi.org/10.1371/journal.pone.0022922
 2. van Hees et al. Separating movement and gravity components in an acceleration signal and implications for the assessment of human daily physical activity. _PLoS One_. 2013 Apr 23;8(4):e61691. doi: https://doi.org/10.1371/journal.pone.0061691
