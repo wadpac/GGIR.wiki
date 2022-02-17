@@ -5,7 +5,7 @@ Occasionally we come across publications where authors do not cite the GGIR soft
 
 If you think a publication is missing from the list, please let me know: https://www.accelting.com/contact/
 
-### 1. Original research publications (non-methodological)
+### 1. Original research publications that used GGIR (non-methodological)
 
 1. Acosta et al. Association of objectively measured physical activity with brown adipose tissue volume and activity in young adults. (2018) doi: https://doi.org/10.1210/jc.2018-01312
 2. Acosta et al. Sleep duration and quality are not associated with brown adipose tissue volume or activity - as determined by 18F-FDG uptake, in young, sedentary adults (2019) doi: https://doi.org/10.1093/sleep/zsz177
@@ -226,7 +226,7 @@ adolescents (2020) doi: https://doi.org//10.1186/s12966-020-01004-8
 14. Taylor et al. Study protocol for the FITR Heart Study: Feasibility, safety, adherence, and efficacy of high intensity interval training in a hospital-initiated rehabilitation program for coronary heart disease. (2017) doi: https://doi.org/10.1016/j.conctc.2017.10.002
 15. Watson et al. Life on holidays: study protocol for a 3-year longitudinal study tracking changes in children’s fitness and fatness during the in-school versus summer holiday period. (2019) doi: https://doi.org/10.1186/s12889-019-7671-7
 
-### 3. Original research publications (methodological)
+### 3. Original research publications (Methodological) involving the use of GGIR
 
 1. Bakrania  et al. Intensity Thresholds on Raw Acceleration Data: Euclidean Norm Minus One (ENMO) and Mean Amplitude Deviation (MAD) Approaches (2016) doi: https://doi.org/10.1371/journal.pone.0164045
 2. Bammann et al. Generation and validation of ActiGraph GT3X+ accelerometer cut-points for assessing physical activity intensity in older adults. The OUTDOOR ACTIVE validation study. (2021) doi: https://doi.org/10.1371/journal.pone.0252615
