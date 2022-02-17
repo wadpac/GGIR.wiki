@@ -1,7 +1,7 @@
 
 # Peer-reviewed academic publications using GGIR:
 
-This is a non-exhaustive list, and mostly limited to publications for which we could check that GGIR was used. Occasionally we come across publications where authors do not cite the GGIR software when GGIR is used. Software citation is important for making the research reproducible and to give credit to the efforts that goes into the development and maintenance of Open Source software.
+This is a non-exhaustive list, and mostly limited to publications for which we could check that GGIR was used. Occasionally we come across publications where authors do not cite the GGIR software while we know from personal correspondence that GGIR was used. Research software citation is important for making the research reproducible and to give credit to the efforts that goes into the development and maintenance of Open Source software.
 
 Please cite the following paper in your work if using GGIR:
 * Migueles, J.H., Rowlands, A.V., Huber, F., Sabia, S. and van Hees, V.T., 2019. GGIR: a research community–driven open source R package for generating physical activity and sleep outcomes from multi-day raw accelerometer data. Journal for the Measurement of Physical Behaviour, 2(3), pp.188-196.
