@@ -251,7 +251,7 @@ adolescents (2020) doi: https://doi.org//10.1186/s12966-020-01004-8
 17. Sundararajan et al. Sleep classification from wrist-worn accelerometer data using random forests (2021) doi: https://doi.org/10.1038/s41598-020-79217-x
 18. Suorsa et al. Comparison of Sedentary Time Between Thigh-Worn and Wrist-Worn Accelerometers (2020) doi: https://doi.org/10.1123/jmpb.2019-0052
 
-### Other methodological publications that relate to GGIR or the use of GGIR
+### Other methodological publications that relate to the design and use of GGIR
 
 1. van Hees et al. Estimation of daily energy expenditure in pregnant and non-pregnant women using a wrist-worn tri-axial accelerometer. _2011_ ;6(7):e22922. doi: https://doi.org/10.1371/journal.pone.0022922
 2. van Hees et al. Separating movement and gravity components in an acceleration signal and implications for the assessment of human daily physical activity. _PLoS One_. 2013 Apr 23;8(4):e61691. doi: https://doi.org/10.1371/journal.pone.0061691
